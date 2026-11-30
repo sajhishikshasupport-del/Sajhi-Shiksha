@@ -585,8 +585,8 @@ input.req-missing{border-color:#c0392b;background:#fff5f4}
 
 <footer>
   <div data-i18n="foot.contact">For suggestions, corrections or queries, contact us</div>
-  <div style="margin-top:6px"><a href="https://wa.me/918077291675">8077291675</a></div>
-  <div style="margin-top:10px"><a href="https://www.sajhishiksha.in/">sajhishiksha.in</a> · <span class="ver" id="appVersion">v1.3</span></div>
+  <div style="margin-top:6px"><a href="https://wa.me/917579797637">7579797637</a></div>
+  <div style="margin-top:10px"><a href="https://www.sajhishiksha.in/">sajhishiksha.in</a> · <span class="ver" id="appVersion">v1.4</span></div>
 </footer>
 
 <script>window.CPD_CONFIG = { API_URL: 'https://script.google.com/macros/s/AKfycbyElTWO0VdFyaWo6sMxgqPF96ttUM1bLPklneiva1X5qS9b3p7TRHXQTJSG6ILZ2FtP/exec', SITE_URL: 'https://www.sajhishiksha.in/cpd-certificate/' };</script>
@@ -783,7 +783,7 @@ xlsx/xlsx.mjs:
 (function () {
   'use strict';
 
-  var VERSION = 'v1.3';
+  var VERSION = 'v1.4';
   var CFG = window.CPD_CONFIG || {};
 
   function track(count) {
@@ -859,7 +859,7 @@ xlsx/xlsx.mjs:
       'msg.noApi': 'स्टाफ़ सूची अभी जुड़ी नहीं है — Google Sheet का लिंक जुड़ने के बाद खोज काम करेगी।',
       'msg.searching': 'खोजा जा रहा है…',
       'msg.notFound': 'कोई विद्यालय नहीं मिला। कोड या नाम जाँचें।',
-      'msg.notFoundContact': 'फिर भी न मिले तो WhatsApp पर बताएँ — 8077291675',
+      'msg.notFoundContact': 'फिर भी न मिले तो WhatsApp पर बताएँ — 7579797637',
       'msg.tryCode': 'कृपया KV कोड से खोजें (जैसे 2387)।',
       'note.data': 'यह सूची आपके विद्यालय की वेबसाइट (staff details पेज) से ली गई है। कुछ गलत हो तो पहले अपने विद्यालय की वेबसाइट पर ठीक कराएँ; फिर भी यहाँ अपडेट न हो तो हमें WhatsApp करें।',
       'msg.loadFail': 'सूची नहीं आ पाई। कृपया दोबारा कोशिश करें।',
@@ -944,7 +944,7 @@ xlsx/xlsx.mjs:
       'msg.noApi': 'The staff list is not connected yet — search will work once the Google Sheet link is added.',
       'msg.searching': 'Searching…',
       'msg.notFound': 'No school found. Please check the code or name.',
-      'msg.notFoundContact': 'Still not found? Message us on WhatsApp — 8077291675',
+      'msg.notFoundContact': 'Still not found? Message us on WhatsApp — 7579797637',
       'msg.tryCode': 'Please try searching with the KV code (e.g. 2387).',
       'note.data': 'This list is taken from your school website (staff details page). If something is wrong, get it corrected on the school website first; if it still does not update here, message us on WhatsApp.',
       'msg.loadFail': 'Could not load the list. Please try again.',
@@ -1107,7 +1107,7 @@ xlsx/xlsx.mjs:
         if (!j || !j.ok || !j.results || !j.results.length) {
           $('searchMsg').innerHTML = esc(t('msg.notFound')) +
             '<br><b>' + esc(t('msg.tryCode')) + '</b>' +
-            '<br><a href="https://wa.me/918077291675" target="_blank" rel="noopener" style="font-weight:700">' +
+            '<br><a href="https://wa.me/917579797637" target="_blank" rel="noopener" style="font-weight:700">' +
             esc(t('msg.notFoundContact')) + '</a>';
           return;
         }
@@ -1127,7 +1127,7 @@ xlsx/xlsx.mjs:
       })
       .catch(function () {
         $('searchMsg').innerHTML = esc(t('msg.loadFail')) +
-          '<br><a href="https://wa.me/918077291675" target="_blank" rel="noopener" style="font-weight:700">' +
+          '<br><a href="https://wa.me/917579797637" target="_blank" rel="noopener" style="font-weight:700">' +
           esc(t('msg.notFoundContact')) + '</a>';
       });
   }
@@ -2003,7 +2003,7 @@ xlsx/xlsx.mjs:
     apiGet({ action: 'school', code: code }).then(function (j) {
       if (!j || !j.ok || !j.school) {
         $('tmList').innerHTML = '<p class="hint">' + esc(t('msg.notFound')) +
-          '<br><a href="https://wa.me/918077291675" target="_blank" rel="noopener" style="font-weight:700">' +
+          '<br><a href="https://wa.me/917579797637" target="_blank" rel="noopener" style="font-weight:700">' +
           esc(t('msg.notFoundContact')) + '</a></p>';
         return;
       }
