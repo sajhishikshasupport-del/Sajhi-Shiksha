@@ -83,6 +83,35 @@ function CircularFormatsPage(): React.ReactElement {
                         { label: currentLeafItem.title, isCurrent: true },
                     ]}
                 />
+                {currentLeafItem.id === 'cpd' && (
+                    <Box
+                        component="a"
+                        href="/cpd-certificate/"
+                        sx={{
+                            display: 'block',
+                            mb: 3,
+                            bgcolor: 'var(--color-yellow)',
+                            border: '3px solid var(--color-border)',
+                            boxShadow: '5px 5px 0px var(--color-shadow)',
+                            p: { xs: 3, md: 4 },
+                            textDecoration: 'none',
+                            color: '#1A1A1A',
+                            transition: 'transform 0.18s ease, box-shadow 0.18s ease',
+                            '&:hover': { transform: 'translate(-3px, -3px)', boxShadow: '8px 8px 0px var(--color-shadow)' },
+                        }}
+                    >
+                        <Typography sx={{ fontFamily: FONT_HEADING, fontWeight: 800, fontSize: { xs: '1.15rem', md: '1.4rem' }, mb: 0.5 }}>
+                            CPD Certificate Generator
+                        </Typography>
+                        <Typography sx={{ fontSize: '0.95rem', color: 'rgba(26, 26, 26, 0.78)' }}>
+                            Apne school ke staff ke CPD certificates ek hi PDF me banayein - free tool
+                        </Typography>
+                        <Box sx={{ display: 'inline-flex', alignItems: 'center', gap: 1, mt: 1.5, fontFamily: FONT_MONO, fontSize: '0.85rem', fontWeight: 700 }}>
+                            Open tool &rarr;
+                        </Box>
+                    </Box>
+                )}
+
                 <LeafView
                     title={currentLeafItem.title}
                     description={currentLeafItem.description}

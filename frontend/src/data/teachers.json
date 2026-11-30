@@ -112,6 +112,13 @@
       "buttonColor": "var(--color-green)",
       "subCards": [
         {
+          "id": "cpd",
+          "title": "CPD - Continuous Professional Development",
+          "description": "KVS circulars, guidelines and FAQs on 50 hours of CPD every year, plus a free CPD certificate generator for school-level workshops.",
+          "driveUrl": "https://drive.google.com/drive/folders/1xVq7a3uMHM5G7IhtCl_1tA30NQDZ82ia",
+          "icon": "FolderOpen"
+        },
+        {
           "id": "goi-kvs-circulars",
           "title": "GOI / KVS Circulars",
           "description": "Government of India and KVS rules and circulars",
