@@ -20,13 +20,38 @@
         },
         {
           "title": "Renewal deadlines matter as much as new applications",
-          "body": "If you already hold a scholarship, renewal is a fresh application every year. Missing the renewal window — for example, the 31 October 2026 deadline for the Central Sector Scheme (CSSS) renewals — can stop the payment.",
-          "meta": "CSSS renewal: 31 Oct 2026 (verify)"
+          "body": "If you already hold a scholarship, renewal is a fresh application every year. For 2026-27 the Central Sector Scheme (CSSS) and J&K/Ladakh renewal window closed for students on 31 October 2026 — what is left is verification: institute (L1) by 15 November and level-2 by 30 November 2026. An application that is not verified cannot move to payment, so ask the college office to confirm it.",
+          "meta": "Closed 31 Oct | L1 15 Nov | L2 30 Nov 2026"
+        },
+        {
+          "title": "CSSS fresh applications now run to 31 December 2026",
+          "body": "The PM-USP Central Sector Scheme of Scholarship for College and University Students (CSSS) — the merit scholarship for students who have just finished Class 12 — is open for fresh applications for 2026-27. Two dates are circulating: the NSP announcement still says 30 November 2026, but the scheme list on the portal (checked 1 December 2026) shows the student window open till 31 December 2026, with institute verification to 15 January 2027 and nodal-officer verification to 31 January 2027. A district notice of 19 November 2026 also speaks of extended timelines for all central-sector schemes. Practical advice: open your own login and fill the form now — do not wait for the announcement text to change. Eligibility: above the 80th percentile of your Class 12 board in your stream, family income up to Rs 4.5 lakh, a regular degree course at an NSP-registered institute, and no other merit or state scholarship.",
+          "meta": "NSP | scheme list 31 Dec 2026 | institute 15 Jan 2027"
+        },
+        {
+          "title": "NMMSS — student window closed 15 November 2026",
+          "body": "The National Means-cum-Merit Scholarship — Rs 12,000 a year for Class 9 to 12, parental income up to Rs 3.5 lakh — closed for student applications on 15 November 2026. Institute verification runs to 30 November and district verification to 15 December 2026; 2,90,014 applications (90,483 fresh and 1,99,531 renewal) had been filed as on 30 October. Nothing more can be filed now — the remaining work is your school's verification.",
+          "meta": "Class 9-12 | Closed 15 Nov | L1 30 Nov"
         },
         {
           "title": "Help is available at Common Service Centres",
           "body": "CSCs provide assisted NSP application (OTR, biometric and form filling) for a fixed charge of about Rs 30. Find one at locator.csccloud.in.",
           "meta": "CSC service: ~Rs 30"
+        },
+        {
+          "title": "Uttar Pradesh — Dashmottar closed, Class 9-12 reopened",
+          "body": "Two separate UP windows. Dashmottar (post-matric, after Class 12: UG, PG, diploma, ITI, B.Ed, B.Tech) closed for students on 13 November 2026; the fresh printout was due 15 November and the hard copy in the institute by 16 November, with institute verification and forwarding on 17 November. Payment is scheduled for 1-10 December (renewal) and 21-31 December 2026 (fresh). Separately, the Social Welfare Department reopened pre-matric (Class 9-10) and post-matric Inter (Class 11-12): fresh applications to 17 November 2026 and renewal to 20 November. What is left now is correction and verification: district-level schedules put the Class 9-12 correction window at 16 November to 14 December 2026, the Dashmottar fresh correction at 6-31 December and the renewal correction at 21 November-20 December, with fresh payment in 27-31 January 2027. Those correction dates come from district offices relaying the department's order, so read your own district or school notice. A student whose status shows 'suspect data' cannot fix it alone — the college or school does it through the portal, inside the window. Confirm on scholarship.up.gov.in — the portal's dates box has lagged behind the department's orders all season.",
+          "meta": "UP | Dashmottar closed 13 Nov | Class 9-12 correction to 14 Dec 2026"
+        },
+        {
+          "title": "31 October and 30 November are not the only deadlines",
+          "body": "Each state runs its own post-matric window and several close much later. Live positions: Karnataka — Social Welfare (SC) 31 January 2027, Tribal Welfare 31 December 2026, Collegiate Education 31 December 2026, Technical Education 31 December 2026, Brahmin Development Board 31 December 2026, Minority Welfare 30 December 2026 (Backward Classes and Disability Welfare closed on 30 November 2026). Rajasthan — Social Justice and Empowerment post-matric 31 December 2026. Uttar Pradesh — Dashmottar correction 6 to 31 December 2026, and renewal payments from 1 December 2026. Haryana 31 January 2027, Delhi 15 February 2027, Chhattisgarh 30 December 2026. Always confirm on your own state portal.",
+          "meta": "State windows: Dec 2026 - Feb 2027"
+        },
+        {
+          "title": "December 2026 — what closes this month",
+          "body": "A short list to act on now. 7 December 2026: INSPIRE Scholarship for Higher Education (DST) — about Rs 80,000 a year for 12,000 students who took up basic or natural sciences after Class 12, applied on online-inspire.gov.in. 9 December 2026: Tata Trusts Merit Scholarship for medical and healthcare courses (MBBS, nursing, dentistry, pharmacy, physiotherapy) — amount assessed case by case. 31 December 2026: the central-scheme cluster on NSP — CSSS, AICTE Pragati, Saksham and Swanath (degree and diploma), Ishan Uday, UGC National Scholarship for Postgraduate Studies, YASASVI Top Class College, PM-USP Special Scholarship for J&K and Ladakh, the PM Scholarship schemes for CAPF/Assam Rifles and for wards of police personnel martyred in terror or Naxal attacks, and the Post-Matric Scholarship for Students with Disabilities. The two private dates come from press listings, so confirm them on the funder's own site.",
+          "meta": "7 Dec INSPIRE | 9 Dec Tata Trusts | 31 Dec NSP cluster"
         }
       ]
     },
@@ -37,8 +62,8 @@
       "items": [
         {
           "title": "PM-USP CSSS — merit scholarship",
-          "body": "For top performers of Class 12 (CBSE and state boards) continuing to college. Approximately Rs 12,000 per year at undergraduate level and Rs 20,000 per year at postgraduate level, subject to revision.",
-          "meta": "Merit-based | Renewal 31 Oct 2026 (verify)"
+          "body": "For top performers of Class 12 (CBSE and state boards) continuing to college — above the 80th percentile of your board in your stream, family income up to Rs 4.5 lakh. Approximately Rs 12,000 per year at undergraduate level and Rs 20,000 per year at postgraduate level, subject to revision. Fresh applications for 2026-27 are open till 30 November 2026; renewals closed on 31 October 2026.",
+          "meta": "Merit-based | Fresh to 31 Dec 2026 | renewal closed"
         },
         {
           "title": "PM YASASVI — OBC, EBC and DNT students",
@@ -48,12 +73,12 @@
         {
           "title": "Top Class Education — SC and ST students",
           "body": "For SC/ST students admitted to premier institutions: full tuition plus living expenses.",
-          "meta": "SC/ST | 31 Oct 2026 (verify)"
+          "meta": "SC/ST | school schemes 15 Nov 2026 (verify)"
         },
         {
-          "title": "AICTE Pragati and Saksham",
-          "body": "Pragati supports girl students and Saksham supports differently-abled students in AICTE-approved diploma and degree programmes, at roughly Rs 50,000 per year.",
-          "meta": "Girls / differently-abled | 31 Oct 2026 (verify)"
+          "title": "AICTE Pragati, Saksham and Swanath",
+          "body": "Pragati supports girl students, Saksham supports students with 40% or more disability, and Swanath supports orphans, wards of martyred armed-forces personnel and children who lost a parent to Covid-19 — in AICTE-approved diploma and degree programmes, at roughly Rs 50,000 per year.",
+          "meta": "Girls / differently-abled / special | 31 Dec 2026"
         },
         {
           "title": "Ishan Uday — North East students",
@@ -69,6 +94,16 @@
           "title": "ICAR scholarships — agriculture students",
           "body": "National Talent Scholarship for agriculture undergraduates (about Rs 3,000 per month) and ICAR PG scholarships for postgraduate agriculture students.",
           "meta": "Agriculture | 31 Oct 2026 (verify)"
+        },
+        {
+          "title": "Central schemes on NSP — 31 December 2026",
+          "body": "The NSP scheme list (checked 1 December 2026) shows most central-sector schemes open for student applications till 31 December 2026, with defective-application and institute verification to 15 January 2027 and district/state/ministry verification to 31 January 2027. This covers CSSS, the AICTE schemes, Ishan Uday, the UGC postgraduate scholarship, YASASVI Top Class College, the J&K and Ladakh special scholarship and the disability post-matric scheme. The portal's announcement page still prints 30 November 2026 for some of them — treat the scheme card as the working date but confirm on your login, and never leave the form for the last evening.",
+          "meta": "NSP | 31 Dec 2026 | institute 15 Jan 2027"
+        },
+        {
+          "title": "PM YASASVI Top Class Education in Schools — student window closed",
+          "body": "Fresh applications for OBC, EBC and DNT school students opened on 22 October 2026 and closed for students on 30 November 2026 (NSP scheme card, checked 1 December 2026); school verification runs to 15 December and district verification to 31 December 2026. Students of Rajasthan, Kerala and Karnataka were told to wait and the window never opened separately for them — if you are in one of those three states, ask the NSP helpline whether a window will be given rather than assuming one.",
+          "meta": "Closed 30 Nov 2026 | RJ, KL, KA: no separate window"
         }
       ]
     },
@@ -79,13 +114,13 @@
       "items": [
         {
           "title": "PM Vidyalaxmi",
-          "body": "A central scheme providing collateral-free and guarantor-free education loans for students admitted to quality higher-education institutions, with interest subvention for families below the income threshold. Apply through the Vidyalaxmi portal.",
-          "meta": "Collateral-free | Check eligible institutions"
+          "body": "A central scheme providing collateral-free and guarantor-free education loans for students admitted on merit to one of about 1,425 quality higher-education institutions, interest capped at the bank's benchmark rate plus 0.5%, with 3% interest subvention during the moratorium for family income up to Rs 8 lakh on loans up to Rs 10 lakh (one lakh fresh students a year) and a 75% credit guarantee on loans up to Rs 7.5 lakh. 64 banks are on the portal; 1,15,528 loans worth Rs 15,994.59 crore were sanctioned up to 27 July 2026 (Lok Sabha reply, 3 August 2026). Apply only at pmvidyalaxmi.co.in. Official tally: 1,15,528 loans worth Rs 15,994.59 crore sanctioned from 6 November 2024 to 27 July 2026 (Lok Sabha reply, 3 August 2026); the credit guarantee fund has issued 14,65,880 guarantees worth Rs 59,843.74 crore up to 21 July 2026.",
+          "meta": "1,425 institutions | Collateral-free | 3% subvention"
         },
         {
           "title": "PM-USP Central Sector Interest Subsidy (CSIS)",
-          "body": "Interest subsidy on education loans during the moratorium period for students from families with annual income below the prescribed limit, for approved courses.",
-          "meta": "Income-capped interest subsidy"
+          "body": "Full interest subsidy during the moratorium for family income up to Rs 4.5 lakh on loans up to Rs 10 lakh, for technical or professional courses at accredited institutions. The claim is filed by your bank, not by the student: the FY 2025-26 claim window runs 1 September to 31 December 2026, so confirm with the branch that the claim has been filed. Note that PM-USP was approved only up to 2025-26; the 2026-27 Budget provides for it but no fresh approval has been announced.",
+          "meta": "Income up to Rs 4.5 lakh | Bank files the claim"
         },
         {
           "title": "Bank education loans",
@@ -101,7 +136,7 @@
       "items": [
         {
           "title": "IIT and NIT fee waivers",
-          "body": "IITs offer full tuition waivers for families below the income threshold and partial waivers in the next slab. NITs and other centrally funded institutes have similar schemes.",
+          "body": "In IITs and NITs the slabs are fixed: full tuition waiver for SC/ST and PwD students; full fee remission where family income is below Rs 1 lakh a year; and two-thirds remission where family income is between Rs 1 lakh and Rs 5 lakh. Other centrally funded institutes run similar schemes.",
           "meta": "Income-linked tuition waiver"
         },
         {
