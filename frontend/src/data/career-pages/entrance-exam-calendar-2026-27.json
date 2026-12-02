@@ -5,7 +5,7 @@
  "sections": [
   {
    "heading": "Which exam is on which date (Oct 2026 – Apr 2027)",
-   "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 29 Nov 2026.",
+   "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 2 Dec 2026.",
    "icon": "calendar",
    "items": [
     {
@@ -237,6 +237,12 @@
      "url": "https://www.rrccr.com/"
     },
     {
+     "title": "1 Dec 2026 – 20 Apr 2027",
+     "meta": "CONFIRMED (JEECUP official notice, 1 Dec 2026)",
+     "body": "JEECUP 2027 (UPJEE Polytechnic) application window — UP polytechnic diploma and post-diploma seats. Class 10 pass with 35% overall and 50% in Physics, Chemistry and Maths; at least 14 years old as on 1 July 2027. Fee Rs 300 (General/OBC), Rs 200 (SC/ST). Correction 16 Apr, admit card 1 May, computer-based exam 7–15 May 2027, result 24 May, counselling from 6 Jun, last date of admission 31 Jul 2027.",
+     "url": "https://jeecup.admissions.nic.in/"
+    },
+    {
      "title": "3 Dec – 31 Dec 2026",
      "meta": "CONFIRMED (SSC notice, 23 Nov 2026)",
      "body": "SSC CHSL 2026 Tier-1 exam window — the start date moved from 30 November to 3 December. SSC's notice of 23 November 2026 says the computer-based Tier-1 runs 3–31 December 2026; the 1 October schedule notice had proposed 30 November. Exam city and date are visible in the candidate login; the admission certificate comes 2–3 days before each candidate's exam date.",
@@ -406,6 +412,12 @@
    "icon": "alarm",
    "items": [
     {
+     "title": "JEECUP 2027 — UP Polytechnic (UPJEE) entrance",
+     "meta": "Apply 1 Dec 2026 – 20 Apr 2027 | Exam 7–15 May 2027 | CONFIRMED (JEECUP official notice, 1 Dec 2026)",
+     "url": "https://jeecup.admissions.nic.in/",
+     "body": "Uttar Pradesh's polytechnic entrance for 2027 admissions — 80 diploma and post-diploma programmes across 149 government, 18 aided, 29 PPP, 1,986 private and 7 other-department polytechnics. Eligibility: Class 10 with 35% overall and 50% in Physics, Chemistry and Maths; at least 14 years old as on 1 July 2027 (born on or before 1 July 2013). Fee Rs 300 (General/OBC), Rs 200 (SC/ST). The exam is a 100-question, 400-mark computer-based test of 2 hours 30 minutes — Physics plus Chemistry 50 questions, Maths 50, no negative marking. Timeline: correction 16 Apr, admit card 1 May, exam 7–15 May, result 24 May, counselling from 6 Jun, admission closes 31 Jul 2027. Applications for UPJEE Post Diploma in Industrial Safety 2027 and UPJEE Working Professional 2027 also opened on 1 Dec 2026."
+    },
+    {
      "title": "DSSSB advertisement 06/2026 — 1,260 posts (Delhi)",
      "meta": "Apply 12 Nov 2026 (12 noon) – 11 Dec 2026 (11:59 PM) | CONFIRMED (official advertisement dated 6 Nov 2026)",
      "url": "https://dsssbonline.nic.in/",
@@ -413,13 +425,13 @@
     },
     {
      "title": "ISRO SAC Ahmedabad — Graduate, Technician and Trade Apprentice 2026",
-     "meta": "Apply 11 Nov (9:30 AM) – 2 Dec 2026 (5 PM) | CONFIRMED (official — Advt SAC:03:2026 dated 11 Nov 2026)",
+     "meta": "Apply 11 Nov (9:30 AM) – 2 Dec 2026 (5 PM) | CONFIRMED (official — Advt SAC:03:2026 dated 11 Nov 2026) — CLOSED 2 Dec 2026 (5 PM)",
      "url": "https://careers.sac.gov.in/",
      "body": "Space Applications Centre, Ahmedabad (ISRO) invites Graduate Apprentices (B.E/B.Tech), Technician Apprentices (Diploma) and Trade Apprentices (ITI / 10th-pass trades) under the Apprentices Act. Stipend is as per the Apprentices Act rates; selection is on merit of qualifying marks, with no written test. The portal stays open only from 9:30 AM on 11 Nov 2026 to 5:00 PM on 2 Dec 2026 — register on careers.sac.gov.in and keep your degree/diploma/ITI certificate and marksheets scanned before you start."
     },
     {
      "title": "RRC Central Railway Act Apprentice 2026-27 — 2,861 training slots",
-     "meta": "Apply 3 Nov (11 AM) – 2 Dec 2026 (5 PM) | CONFIRMED (official notification RRC/CR/AA/2026, 3 Nov 2026)",
+     "meta": "Apply 3 Nov (11 AM) – 2 Dec 2026 (5 PM) | CONFIRMED (official notification RRC/CR/AA/2026, 3 Nov 2026) — CLOSED 2 Dec 2026 (5 PM)",
      "url": "https://www.rrccr.com/",
      "body": "One year of apprenticeship training in ITI trades across five clusters — Mumbai 1,712, Bhusawal 500, Pune 271, Nagpur 221, Solapur 157. Eligibility: Class 10 with at least 50% plus an NCVT or SCVT ITI certificate in the relevant trade; age 15–24 as on 3 Nov 2026 (5 years' relaxation SC/ST, 3 years OBC, 10 years PwBD). Fee Rs 100; stipend Rs 9,600 a month; no hostel. There is no written exam — merit is the simple average of Class 10 and ITI marks. Engineering graduates and diploma holders are not eligible under this notification (a separate scheme applies to them). Only one cluster may be chosen and only one application is allowed."
     },
