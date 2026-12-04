@@ -5,9 +5,15 @@
  "sections": [
   {
    "heading": "Which exam is on which date (Oct 2026 – Apr 2027)",
-   "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 2 Dec 2026.",
+   "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 3 Dec 2026.",
    "icon": "calendar",
    "items": [
+    {
+     "title": "1 Dec 2026 – 20 Apr 2027",
+     "meta": "CONFIRMED (JEECUP official notice, 1 Dec 2026)",
+     "body": "JEECUP 2027 (UPJEE Polytechnic) application window — UP polytechnic diploma and post-diploma seats. Class 10 pass with 35% overall and 50% in Physics, Chemistry and Maths; at least 14 years old as on 1 July 2027. Fee Rs 300 (General/OBC), Rs 200 (SC/ST). Correction 16 Apr, admit card 1 May, computer-based exam 7–15 May 2027, result 24 May, counselling from 6 Jun, last date of admission 31 Jul 2027.",
+     "url": "https://jeecup.admissions.nic.in/"
+    },
     {
      "title": "25 Oct 2026",
      "meta": "CONFIRMED",
@@ -237,15 +243,9 @@
      "url": "https://www.rrccr.com/"
     },
     {
-     "title": "1 Dec 2026 – 20 Apr 2027",
-     "meta": "CONFIRMED (JEECUP official notice, 1 Dec 2026)",
-     "body": "JEECUP 2027 (UPJEE Polytechnic) application window — UP polytechnic diploma and post-diploma seats. Class 10 pass with 35% overall and 50% in Physics, Chemistry and Maths; at least 14 years old as on 1 July 2027. Fee Rs 300 (General/OBC), Rs 200 (SC/ST). Correction 16 Apr, admit card 1 May, computer-based exam 7–15 May 2027, result 24 May, counselling from 6 Jun, last date of admission 31 Jul 2027.",
-     "url": "https://jeecup.admissions.nic.in/"
-    },
-    {
      "title": "3 Dec – 31 Dec 2026",
-     "meta": "CONFIRMED (SSC notice, 23 Nov 2026)",
-     "body": "SSC CHSL 2026 Tier-1 exam window — the start date moved from 30 November to 3 December. SSC's notice of 23 November 2026 says the computer-based Tier-1 runs 3–31 December 2026; the 1 October schedule notice had proposed 30 November. Exam city and date are visible in the candidate login; the admission certificate comes 2–3 days before each candidate's exam date.",
+     "meta": "CONFIRMED (SSC notice, 23 Nov 2026) — UNDERWAY from 3 Dec 2026",
+     "body": "SSC CHSL 2026 Tier-1 — the exam began on 3 December 2026 and runs to 31 December across 18 exam days and 54 shifts (three shifts a day) at 200+ centres. 2,536 vacancies (LDC, JSA, DEO), with 15,71,342 registered candidates — roughly 620 candidates per vacancy. Exam days: 3–5 Dec, 14–19 Dec, 21–26 Dec (no exam on 25 Dec) and 28–31 Dec. Shifts: 9–10 AM, 1–2 PM and 5–6 PM. The admission certificate is released 2–3 days before each candidate's own date.",
      "url": "https://ssc.gov.in/"
     },
     {
@@ -321,6 +321,12 @@
      "url": "https://www.uceed.iitb.ac.in/"
     },
     {
+     "title": "18 Jan 2027",
+     "meta": "CONFIRMED (RBISB short notice, 1 Dec 2026)",
+     "body": "RBI Officers in Grade 'A' (DR) (General) 2026 — computer-based test for 40 posts.",
+     "url": "https://www.rbi.org.in/"
+    },
+    {
      "title": "20–24 and 28 Jan 2027",
      "meta": "CONFIRMED (NTA calendar)",
      "body": "JEE Main 2027, Session 1 (revised dates announced 26 Oct).",
@@ -355,6 +361,12 @@
      "meta": "CONFIRMED (UPMSP)",
      "body": "UP Board (UPMSP) Class 10 and Class 12 board examinations 2027.",
      "url": "https://upmsp.edu.in/"
+    },
+    {
+     "title": "14 Mar 2027",
+     "meta": "CONFIRMED (UPSC notification, 25 Nov 2026)",
+     "body": "CISF AC (EXE) LDCE-2027 — departmental exam for serving CISF officers.",
+     "url": "https://www.upsc.gov.in/exam-notification/"
     },
     {
      "title": "2–31 Mar 2027",
@@ -418,6 +430,48 @@
      "body": "Uttar Pradesh's polytechnic entrance for 2027 admissions — 80 diploma and post-diploma programmes across 149 government, 18 aided, 29 PPP, 1,986 private and 7 other-department polytechnics. Eligibility: Class 10 with 35% overall and 50% in Physics, Chemistry and Maths; at least 14 years old as on 1 July 2027 (born on or before 1 July 2013). Fee Rs 300 (General/OBC), Rs 200 (SC/ST). The exam is a 100-question, 400-mark computer-based test of 2 hours 30 minutes — Physics plus Chemistry 50 questions, Maths 50, no negative marking. Timeline: correction 16 Apr, admit card 1 May, exam 7–15 May, result 24 May, counselling from 6 Jun, admission closes 31 Jul 2027. Applications for UPJEE Post Diploma in Industrial Safety 2027 and UPJEE Working Professional 2027 also opened on 1 Dec 2026."
     },
     {
+     "title": "RBI Officers in Grade 'A' (DR) (General) 2026 — 40 posts",
+     "meta": "Apply 4–24 Dec 2026 (6 PM) | CBT 18 Jan 2027 | CONFIRMED short notice (RBISB advertisement RBISB/BA/03/2026-27, 1 Dec 2026); detailed advertisement 4 Dec 2026",
+     "body": "Reserve Bank of India Services Board — 40 Officers in Grade 'A' (Direct Recruit) (General) under the Combined Seniority Group cadre, Panel Year 2026. Pay scale ₹62,500–₹1,26,100. Short notice released 1 December 2026; the detailed advertisement with eligibility, category-wise vacancies and fee comes on 4 December 2026. This is Grade 'A', not Grade 'B' — the Grade 'B' (DR) 2027 notification sits in RBI's calendar for February 2027.",
+     "url": "https://www.rbi.org.in/"
+    },
+    {
+     "title": "RRB Isolated Categories (CEN 09/2026) — about 191 posts",
+     "meta": "Apply by 4 Dec 2026 | reported (verify on rrbapply.gov.in)",
+     "body": "Railway Recruitment Board isolated-category posts — the posts that sit outside the main NTPC and Group-D streams. A small drive with a short window; the last date is 4 December 2026. Check the post list, qualification and fee on the official CEN before applying.",
+     "url": "https://www.rrbapply.gov.in/"
+    },
+    {
+     "title": "CISF AC (EXE) LDCE-2027 (UPSC)",
+     "meta": "Apply by 15 Dec 2026 (6 PM) | Exam 14 Mar 2027 | CONFIRMED (UPSC examination notifications, notified 25 Nov 2026)",
+     "body": "UPSC's Limited Departmental Competitive Examination for Assistant Commandant (Executive) in the Central Industrial Security Force. This is a departmental exam — only serving CISF officers in the eligible grades can apply; it is not open to the general public.",
+     "url": "https://www.upsc.gov.in/exam-notification/"
+    },
+    {
+     "title": "UPPSC Civil Judge (Junior Division) 2026 — 365 posts",
+     "meta": "Apply by 21 Dec 2026 | reported (verify on uppsc.up.nic.in)",
+     "body": "Uttar Pradesh Public Service Commission — 365 posts of Civil Judge (Junior Division). LL.B. with enrolment as an advocate and one year of legal practice; age 22–35 years, calculated as on 1 July 2027. Three stages: preliminary, mains and interview.",
+     "url": "https://uppsc.up.nic.in/"
+    },
+    {
+     "title": "UKSSSC Uttarakhand Police Sub-Inspector 2026 — 200 posts",
+     "meta": "Apply 1–31 Dec 2026 | reported (verify on sssc.uk.gov.in)",
+     "body": "Uttarakhand Subordinate Service Selection Commission — 200 Sub-Inspector posts across Civil Police, Intelligence, Platoon Commander, Fire Station Second Officer and Deputy Excise Inspector. Graduate level; a physical test plus a written examination.",
+     "url": "https://sssc.uk.gov.in/"
+    },
+    {
+     "title": "UKSSSC Uttarakhand Police Constable 2026 — 1,694 posts",
+     "meta": "Apply by 25 Dec 2026 | reported (verify on sssc.uk.gov.in)",
+     "body": "Constable recruitment across the Police, Forest, Prisons and Correctional Services, and Transport departments. Class 12 pass, age 18–25 (relaxation as per rules); selection is a physical test, a written exam and document verification.",
+     "url": "https://sssc.uk.gov.in/"
+    },
+    {
+     "title": "BPSC Assistant Education Development Officer (AEDO) 2026 — 935 posts",
+     "meta": "Apply 1–31 Dec 2026 | reported (verify on bpsc.bihar.gov.in)",
+     "body": "Bihar Public Service Commission has cancelled the earlier advertisement and issued a fresh one for 935 AEDO posts, with selection changed from a single exam to prelims plus mains. Graduate, age 21–37. Anyone who applied under the old advertisement has to apply again.",
+     "url": "https://www.bpsc.bihar.gov.in/"
+    },
+    {
      "title": "DSSSB advertisement 06/2026 — 1,260 posts (Delhi)",
      "meta": "Apply 12 Nov 2026 (12 noon) – 11 Dec 2026 (11:59 PM) | CONFIRMED (official advertisement dated 6 Nov 2026)",
      "url": "https://dsssbonline.nic.in/",
@@ -425,13 +479,13 @@
     },
     {
      "title": "ISRO SAC Ahmedabad — Graduate, Technician and Trade Apprentice 2026",
-     "meta": "Apply 11 Nov (9:30 AM) – 2 Dec 2026 (5 PM) | CONFIRMED (official — Advt SAC:03:2026 dated 11 Nov 2026) — CLOSED 2 Dec 2026 (5 PM)",
+     "meta": "Apply 11 Nov (9:30 AM) – 2 Dec 2026 (5 PM) | CONFIRMED (official — Advt SAC:03:2026 dated 11 Nov 2026)",
      "url": "https://careers.sac.gov.in/",
      "body": "Space Applications Centre, Ahmedabad (ISRO) invites Graduate Apprentices (B.E/B.Tech), Technician Apprentices (Diploma) and Trade Apprentices (ITI / 10th-pass trades) under the Apprentices Act. Stipend is as per the Apprentices Act rates; selection is on merit of qualifying marks, with no written test. The portal stays open only from 9:30 AM on 11 Nov 2026 to 5:00 PM on 2 Dec 2026 — register on careers.sac.gov.in and keep your degree/diploma/ITI certificate and marksheets scanned before you start."
     },
     {
      "title": "RRC Central Railway Act Apprentice 2026-27 — 2,861 training slots",
-     "meta": "Apply 3 Nov (11 AM) – 2 Dec 2026 (5 PM) | CONFIRMED (official notification RRC/CR/AA/2026, 3 Nov 2026) — CLOSED 2 Dec 2026 (5 PM)",
+     "meta": "Apply 3 Nov (11 AM) – 2 Dec 2026 (5 PM) | CONFIRMED (official notification RRC/CR/AA/2026, 3 Nov 2026)",
      "url": "https://www.rrccr.com/",
      "body": "One year of apprenticeship training in ITI trades across five clusters — Mumbai 1,712, Bhusawal 500, Pune 271, Nagpur 221, Solapur 157. Eligibility: Class 10 with at least 50% plus an NCVT or SCVT ITI certificate in the relevant trade; age 15–24 as on 3 Nov 2026 (5 years' relaxation SC/ST, 3 years OBC, 10 years PwBD). Fee Rs 100; stipend Rs 9,600 a month; no hostel. There is no written exam — merit is the simple average of Class 10 and ITI marks. Engineering graduates and diploma holders are not eligible under this notification (a separate scheme applies to them). Only one cluster may be chosen and only one application is allowed."
     },
@@ -479,8 +533,8 @@
     },
     {
      "title": "NDA (I) and CDS (I) 2027 (UPSC)",
-     "body": "Notification and application window for the first NDA and CDS exams of 2027, per the UPSC calendar.",
-     "meta": "Apply 2–22 Dec 2026 | Exam 11 Apr 2027 | CONFIRMED (UPSC calendar)",
+     "body": "Notification released on 2 December 2026. NDA & NA (I): Class 12 pass or appearing — PCM compulsory for the Air Force, Navy and Naval Academy wings; unmarried male and female; fee ₹100 (SC/ST and females exempt). CDS (I): graduates and final-year students, for the IMA, INA, Air Force Academy and Officers' Training Academy courses. Both exams are on 11 April 2027.",
+     "meta": "Apply 2–22 Dec 2026 (6 PM) | Exam 11 Apr 2027 | CONFIRMED (official UPSC notifications No. 3/2027-NDA-I and 4/2027-CDS-I, 2 Dec 2026)",
      "url": "https://upsc.gov.in/"
     },
     {
