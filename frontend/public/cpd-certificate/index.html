@@ -586,7 +586,7 @@ input.req-missing{border-color:#c0392b;background:#fff5f4}
 <footer>
   <div data-i18n="foot.contact">For suggestions, corrections or queries, contact us</div>
   <div style="margin-top:6px"><a href="https://wa.me/917579797637">7579797637</a></div>
-  <div style="margin-top:10px"><a href="https://www.sajhishiksha.in/">sajhishiksha.in</a> · <span class="ver" id="appVersion">v1.4</span></div>
+  <div style="margin-top:10px"><a href="https://www.sajhishiksha.in/">sajhishiksha.in</a> · <span class="ver" id="appVersion">v1.5</span></div>
 </footer>
 
 <script>window.CPD_CONFIG = { API_URL: 'https://script.google.com/macros/s/AKfycbyElTWO0VdFyaWo6sMxgqPF96ttUM1bLPklneiva1X5qS9b3p7TRHXQTJSG6ILZ2FtP/exec', SITE_URL: 'https://www.sajhishiksha.in/cpd-certificate/' };</script>
@@ -783,7 +783,7 @@ xlsx/xlsx.mjs:
 (function () {
   'use strict';
 
-  var VERSION = 'v1.4';
+  var VERSION = 'v1.5';
   var CFG = window.CPD_CONFIG || {};
 
   function track(count) {
@@ -1419,6 +1419,15 @@ xlsx/xlsx.mjs:
     return '';
   }
 
+  /* workshop title ke aage date: " (dd-mm-yyyy)" */
+  function withDate_(title) {
+    var d = (state.workshop.date || '').trim();
+    if (!d) return title;
+    var m = d.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    var pretty = m ? (m[3] + '-' + m[2] + '-' + m[1]) : d;
+    return (title ? title + ' ' : '') + '(' + pretty + ')';
+  }
+
   function valuesFor(teacher) {
     return {
       year: workshopYear(),
@@ -1428,8 +1437,8 @@ xlsx/xlsx.mjs:
       desigEn: (teacher.desigEn || '').trim() || (teacher.desigHi || '').trim(),
       schoolHi: schoolCoreHi(), schoolEn: schoolCoreEn(),
       regionHi: regionCoreHi(), regionEn: regionCoreEn(),
-      progHi: (state.workshop.titleHi || '').trim() || (state.workshop.titleEn || '').trim(),
-      progEn: (state.workshop.titleEn || '').trim() || (state.workshop.titleHi || '').trim(),
+      progHi: withDate_((state.workshop.titleHi || '').trim() || (state.workshop.titleEn || '').trim()),
+      progEn: withDate_((state.workshop.titleEn || '').trim() || (state.workshop.titleHi || '').trim()),
       hours: state.workshop.hours || ''
     };
   }
