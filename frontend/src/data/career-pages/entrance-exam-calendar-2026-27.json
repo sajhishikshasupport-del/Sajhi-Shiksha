@@ -5,7 +5,7 @@
  "sections": [
   {
    "heading": "Which exam is on which date (Oct 2026 – Apr 2027)",
-   "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 7 Dec 2026.",
+   "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 10 Dec 2026.",
    "icon": "calendar",
    "items": [
     {
@@ -299,7 +299,7 @@
     {
      "title": "14–18 and 21 Dec 2026",
      "meta": "CONFIRMED",
-     "body": "UGC NET December 2026 (revised dates announced 26 Oct). Admit card download was scheduled from 7 December 2026; the link was not live at 11 PM IST on 7 December — NTA issues hall tickets in phases, 2-7 days before the candidate's own exam date.",
+     "body": "UGC NET December 2026 (revised dates announced 26 Oct), 87 subjects. The admit card was released on 8 December 2026 (NTA notice of 8 December; the bulletin had said 7 December) and is issued phase-wise according to each candidate's exam date. Two shifts daily, 9 AM-12 noon and 3-6 PM; gates close 30 minutes before the shift.",
      "url": "https://ugcnet.nta.ac.in/"
     },
     {
@@ -375,6 +375,12 @@
      "url": "https://upmsp.edu.in/"
     },
     {
+     "title": "21 Feb 2027",
+     "meta": "CONFIRMED (OPSC Advt. 16 of 2026-27); NSCL CBT tentative",
+     "body": "OPSC Insurance Medical Officer 2026 (58 posts) written examination at Bhubaneswar, tentative. National Seeds Corporation's trainee recruitment computer-based test is also tentatively scheduled for this date.",
+     "url": "https://www.opsc.gov.in/"
+    },
+    {
      "title": "14 Mar 2027",
      "meta": "CONFIRMED (UPSC notification, 25 Nov 2026)",
      "body": "CISF AC (EXE) LDCE-2027 — departmental exam for serving CISF officers.",
@@ -435,6 +441,18 @@
    "body": "Application windows open now, then recently closed ones (marked CLOSED, kept for reference). Check the official website before the last date.",
    "icon": "alarm",
    "items": [
+    {
+     "title": "National Seeds Corporation (NSCL) — 177 Management Trainee, Junior Officer and Trainee posts",
+     "meta": "Apply 9 Dec 2026 – 8 Jan 2027 | CBT 21 Feb 2027 (tentative) | CONFIRMED (advertisement RECTT/2/NSC/2026, 9 Dec 2026)",
+     "body": "National Seeds Corporation Limited, a Government of India Mini Ratna company, has invited 177 posts — Management Trainee, Junior Officer-I (Official Language), Diploma Trainee and Trainee (Agriculture, Quality Control, Marketing, Accounts) — under Advertisement No. RECTT/2/NSC/2026. Online applications opened on 9 December 2026 and close at 11:59 PM on 8 January 2027 at indiaseeds.com. Eligibility is a diploma, a degree or a post-graduate degree depending on the post; age 18-27 or 18-30 post-wise. Selection is a computer-based test, tentatively on 21 February 2027, then an interview (Management Trainee only), document verification and medical. This is a central PSU job route for diploma holders and graduates, not a degree admission test.",
+     "url": "https://www.indiaseeds.com/"
+    },
+    {
+     "title": "OPSC Insurance Medical Officer 2026 (Odisha) — 58 posts",
+     "meta": "Apply 9–24 Dec 2026 (5 PM) | Exam 21 Feb 2027 | CONFIRMED (OPSC Advt. No. 16 of 2026-27, notice 6858/PSC dated 1 Dec 2026)",
+     "body": "Odisha Public Service Commission — 58 Insurance Medical Officer posts in Group-A (Junior Branch) of the Odisha Employees State Insurance Medical Service cadre under the Labour and ESI Department (20 posts reserved for women). MBBS graduates registered with the Odisha Council of Medical Registration can apply online at opsc.gov.in from 9 December to 24 December 2026 (5 PM); fee ₹700. The written examination is tentatively on 21 February 2027 at Bhubaneswar. Only the short advertisement is out; the examination scheme and syllabus are in the separate long advertisement on opsc.gov.in.",
+     "url": "https://www.opsc.gov.in/"
+    },
     {
      "title": "WBPSC Livestock Development Assistant 2026 (West Bengal) — 270 posts",
      "meta": "Apply 7-27 Dec 2026 (3 PM) | No fee | CONFIRMED (official notification, 30 Nov 2026)",
@@ -533,8 +551,8 @@
     },
     {
      "title": "UGC NET December 2026 cycle",
-     "body": "Registration closed at 11:50 PM on 31 October 2026 (NTA notice of 27 October, no late fee). The application correction window was 2 to 4 November 2026. NTA released the advance exam-city intimation slip on 25 November 2026 (postponed from 23 November) - it names only the city and is not the admit card. NTA has also opened a window for candidates allotted a city outside their four preferences to choose another city. Admit card 7 December; exam 14-18 and 21 December 2026 in two shifts daily (9 AM-12 noon and 3-6 PM); subject-wise schedule released 19 November 2026. Over nine lakh candidates registered. Admit card: the bulletin gives 7 December as the download date, but the link had not opened by 11 PM IST on 7 December; NTA releases hall tickets phase-wise, 2-7 days before each candidate's exam date.",
-     "meta": "Closed 31 Oct | City slip OUT 25 Nov (was 23 Nov) | Admit card due from 7 Dec (not live at 11 PM, 7 Dec) | Exam 14-18 and 21 Dec 2026 | CONFIRMED (official NTA notices, Nov-Dec 2026)",
+     "body": "Registration closed at 11:50 PM on 31 October 2026 (NTA notice of 27 October, no late fee). The application correction window was 2 to 4 November 2026. NTA released the advance exam-city intimation slip on 25 November 2026 (postponed from 23 November) - it names only the city and is not the admit card. NTA has also opened a window for candidates allotted a city outside their four preferences to choose another city. Admit card released on 8 December 2026 (NTA notice of 8 December) - a day after the 7 December date printed in the bulletin, and issued phase-wise by exam date; exam 14-18 and 21 December 2026 in two shifts daily (9 AM-12 noon and 3-6 PM) across 87 subjects; subject-wise schedule released 19 November 2026. Over nine lakh candidates registered. Carry the printed admit card with the undertaking and a photo ID; gates close 30 minutes before each shift.",
+     "meta": "Closed 31 Oct | City slip OUT 25 Nov | Admit card RELEASED 8 Dec 2026 | Exam 14-18 and 21 Dec 2026 | CONFIRMED (official NTA notices, Nov-Dec 2026)",
      "url": "https://ugcnet.nta.ac.in/"
     },
     {
@@ -774,7 +792,7 @@
    "items": [
     {
      "title": "NEET UG 2027",
-     "body": "No official date exists. NTA's revised calendar of 26 October 2026 covers December 2026–April 2027 and does not list NEET UG. The exam-reform task force chaired by Nandan Nilekani, whose report was due in October 2026, has been given time till January 2027 (reported 1 November 2026), which makes a February 2027 notification the realistic window. Press reports say the panel is considering a phased move — computer-based and pen-and-paper shifts running side by side in 2027, with a full CBT switch possibly in 2028-29 — but this is reported, not decided. 2 May 2027 (first Sunday of May) is an estimate only. As of 25 November 2026 no 2027 bulletin or registration is out; NTA's NEET page shows the information bulletin in February 2027 and the exam on the first Sunday of May 2027 (a pattern, not a notified date). On 24 November, government sources were reported saying the Centre may let candidates choose between CBT and pen-and-paper for 2027 — reported, not decided.",
+     "body": "No official date exists. NTA's revised calendar of 26 October 2026 covers December 2026–April 2027 and does not list NEET UG. The exam-reform task force chaired by Nandan Nilekani, whose report was due in October 2026, has been given time till January 2027 (reported 1 November 2026), which makes a February 2027 notification the realistic window. Press reports say the panel is considering a phased move — computer-based and pen-and-paper shifts running side by side in 2027, with a full CBT switch possibly in 2028-29 — but this is reported, not decided. 2 May 2027 (first Sunday of May) is an estimate only. As of 25 November 2026 no 2027 bulletin or registration is out; NTA's NEET page shows the information bulletin in February 2027 and the exam on the first Sunday of May 2027 (a pattern, not a notified date). On 24 November, government sources were reported saying the Centre may let candidates choose between CBT and pen-and-paper for 2027 — reported, not decided. On 10 December 2026 NTA opened a dedicated NEET UG 2027 page at nta.gov.in/exams/neet with a candidate-journey section, a dates section and syllabus/PYQ pages. It carries no exam date, no registration date and no exam mode yet, so nothing above changes.",
      "meta": "Notification NOT ANNOUNCED (Feb 2027 now likely) | Exam NOT ANNOUNCED (early May 2027 is only an estimate) | CBT / hybrid / choice-of-mode still undecided (task force reports by Jan 2027)",
      "url": "https://neet.nta.nic.in/"
     },
@@ -848,8 +866,8 @@
     },
     {
      "title": "UGC NET (December 2026)",
-     "body": "Qualifies candidates for assistant professor and junior research fellowship roles. Registration closed on 31 October 2026; correction window was 2-4 November 2026; the advance exam-city slip was released on 25 November 2026 (postponed from 23 November) and NTA has opened a window to change city if the allotted city is outside your four preferences; admit card 7 December; exam 14-18 and 21 December 2026, two shifts daily.",
-     "meta": "City slip OUT 25 Nov | Admit card 7 Dec | Exam 14-18 and 21 Dec 2026 | CONFIRMED (official)",
+     "body": "Qualifies candidates for assistant professor and junior research fellowship roles. Registration closed on 31 October 2026; correction window was 2-4 November 2026; the advance exam-city slip was released on 25 November 2026 (postponed from 23 November) and NTA has opened a window to change city if the allotted city is outside your four preferences; admit card released 8 December 2026; exam 14-18 and 21 December 2026, two shifts daily.",
+     "meta": "City slip OUT 25 Nov | Admit card OUT 8 Dec | Exam 14-18 and 21 Dec 2026 | CONFIRMED (official)",
      "url": "https://ugcnet.nta.ac.in/"
     },
     {
