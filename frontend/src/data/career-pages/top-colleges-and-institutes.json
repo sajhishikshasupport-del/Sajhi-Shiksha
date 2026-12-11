@@ -290,6 +290,38 @@
           "meta": "179 institutes researched"
         }
       ]
+    },
+    {
+      "heading": "Common questions",
+      "body": "The three questions parents ask most about these rankings, answered from the NIRF 2025 lists above.",
+      "icon": "help",
+      "items": [
+        {
+          "title": "Which are the top universities in India?",
+          "body": "In the NIRF 2025 university category the top five are Indian Institute of Science, Bengaluru (#1), Jawaharlal Nehru University, New Delhi (#2), Manipal Academy of Higher Education (#3), Jamia Millia Islamia (#4) and University of Delhi (#5). NIRF is the Ministry of Education's own annual ranking, so it is the safest single list to start from.",
+          "meta": "NIRF 2025 | University category"
+        },
+        {
+          "title": "Which are the top colleges in India?",
+          "body": "In the NIRF 2025 college category the top five are all University of Delhi colleges: Hindu College (#1), Miranda House (#2), Hans Raj College (#3), Kirori Mal College (#4) and St. Stephen's College (#5). College and university are separate NIRF categories, so a college can outrank a university in this list.",
+          "meta": "NIRF 2025 | College category"
+        },
+        {
+          "title": "Which entrance exam do these institutes use?",
+          "body": "It depends on the institute, not the rank. Many central universities (University of Delhi, JNU, Jamia Millia Islamia) admit undergraduates through CUET-UG; IISc Bengaluru uses its own admission test for its UG programme; medical seats go through NEET-UG; and several private deemed universities such as Manipal run their own tests (MET). Always confirm on the institute's official admission page for the year you are applying.",
+          "meta": "CUET-UG, NEET-UG or institute test"
+        },
+        {
+          "title": "Is one ranking list enough to choose?",
+          "body": "No. NIRF ranks separately by category — overall, university, college, engineering, medical, law, management and pharmacy — so the same institute can sit at different positions in different lists. Pick the category that matches the course your child wants, then check the course, fees and eligibility on the institute's own site.",
+          "meta": "Match the category to the course"
+        },
+        {
+          "title": "How current are these rankings?",
+          "body": "These are the NIRF 2025 rankings. NIRF publishes a fresh list every year, and positions shift, so check nirfindia.org before you finalise a shortlist. We refresh this page when a new NIRF list is released.",
+          "meta": "NIRF 2025 | check nirfindia.org"
+        }
+      ]
     }
   ]
 }
