@@ -25,9 +25,10 @@ function ForStudentsPage(): React.ReactElement {
     const officialLinks = studentsData.officialLinks;
 
     useSEO({
-        title: 'For Students — Mathematics Resources',
-        description: 'Mathematics study materials for Classes 6 to 12. Free question papers, notes, and resources for KVS students.',
+        title: 'For Students — CBSE & NCERT Study Resources',
+        description: 'Official CBSE and NCERT study resources for Classes 6 to 12 - textbooks, exemplar problems, sample papers, marking schemes, previous year papers and lab manuals for all subjects.',
         canonicalPath: '/for-students',
+        ogImage: '/images/og-students.png',
         noIndex: false,
     });
 
