@@ -35,9 +35,9 @@ const DEFAULT_OG_IMAGE = '/images/og-image.png';
 const ROUTES = [
     {
         path: 'for-students',
-        title: 'For Students — Mathematics Resources — Sajhi Shiksha',
+        title: 'For Students — CBSE & NCERT Study Resources — Sajhi Shiksha',
         description:
-            'Mathematics study materials for Classes 6 to 12. Free question papers, notes, and resources for KVS students.',
+            'Official CBSE and NCERT study resources for Classes 6 to 12 - textbooks, exemplar problems, sample papers, marking schemes, previous year papers and lab manuals for all subjects.',
         ogImage: '/images/og-students.png',
     },
     {
