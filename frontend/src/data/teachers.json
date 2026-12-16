@@ -96,6 +96,13 @@
           "driveUrl": "https://drive.google.com/embeddedfolderview?id=1QxqTrq5NmCZuEGNrms-q-o-qdfW__zB8#list"
         },
         {
+          "id": "remedial-revision",
+          "title": "Remedial & Revision",
+          "description": "Remedial teaching material and revision plans/schedules for Maths",
+          "icon": "MenuBook",
+          "driveUrl": "https://drive.google.com/embeddedfolderview?id=1mqigHxcgR_KGdkOLCe7savlcnLHkdtG-#list"
+        },
+        {
           "id": "ppts-worksheets",
           "title": "PPTs / Worksheets",
           "description": "PowerPoint presentations and worksheets for Mathematics",
@@ -111,13 +118,6 @@
       "icon": "FolderOpen",
       "buttonColor": "var(--color-green)",
       "subCards": [
-        {
-          "id": "cpd",
-          "title": "CPD - Continuous Professional Development",
-          "description": "KVS circulars, guidelines and FAQs on 50 hours of CPD every year, plus a free CPD certificate generator for school-level workshops.",
-          "driveUrl": "https://drive.google.com/drive/folders/1xVq7a3uMHM5G7IhtCl_1tA30NQDZ82ia",
-          "icon": "FolderOpen"
-        },
         {
           "id": "goi-kvs-circulars",
           "title": "GOI / KVS Circulars",
