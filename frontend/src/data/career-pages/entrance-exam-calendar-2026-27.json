@@ -5,7 +5,7 @@
   "sections": [
     {
       "heading": "Which exam is on which date (Oct 2026 – Apr 2027)",
-      "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 10 Dec 2026.",
+      "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 17 Dec 2026.",
       "icon": "calendar",
       "items": [
         {
@@ -287,7 +287,7 @@
         {
           "title": "12–13 Dec 2026",
           "meta": "CONFIRMED (CBSE press release, 6 Dec 2026)",
-          "body": "CTET 2026 (CBSE) — Central Teacher Eligibility Test, 22nd edition, offline OMR mode, on 12 and 13 December 2026. CBSE's press release of 6 December 2026 repeats these dates and the carry list (printed admit card, one photo ID, blue/black ballpoint pen, transparent 500 ml bottle). The exam-city slip came out on 27 November; the admit card is released about two days before each candidate's exam (around 10 December) and was not out at 11 PM on 7 December.",
+          "body": "CTET 2026 (CBSE) — Central Teacher Eligibility Test, 22nd edition, offline OMR mode, on 12 and 13 December 2026. CBSE's press release of 6 December 2026 repeats these dates and the carry list (printed admit card, one photo ID, blue/black ballpoint pen, transparent 500 ml bottle). The exam-city slip came out on 27 November; the admit card is released about two days before each candidate's exam (around 10 December) and was not out at 11 PM on 7 December. The exam was held on both days, 12 and 13 December 2026, with no postponement reported (checked 17 December 2026).",
           "url": "https://ctet.nic.in/"
         },
         {
@@ -305,7 +305,7 @@
         {
           "title": "14–18 and 21 Dec 2026",
           "meta": "CONFIRMED",
-          "body": "UGC NET December 2026 (revised dates announced 26 Oct), 87 subjects. The admit card was released on 8 December 2026 (NTA notice of 8 December; the bulletin had said 7 December) and is issued phase-wise according to each candidate's exam date. Two shifts daily, 9 AM-12 noon and 3-6 PM; gates close 30 minutes before the shift.",
+          "body": "UGC NET December 2026 (revised dates announced 26 Oct), 87 subjects. The admit card was released on 8 December 2026 (NTA notice of 8 December; the bulletin had said 7 December) and is issued phase-wise according to each candidate's exam date. Two shifts daily, 9 AM-12 noon and 3-6 PM; gates close 30 minutes before the shift. Status on 17 December 2026: the 14, 15 and 16 December days are over; papers continue on 17, 18 and 21 December, and NTA has made no change to the published schedule.",
           "url": "https://ugcnet.nta.ac.in/"
         },
         {
@@ -459,6 +459,42 @@
       "body": "Application windows open now, then recently closed ones (marked CLOSED, kept for reference). Check the official website before the last date.",
       "icon": "alarm",
       "items": [
+        {
+          "title": "ICAR-ASRB Technical Assistant (T-3) and Senior Technical Assistant (T-4) — 1,393 posts",
+          "meta": "Apply by 17 Dec 2026, 11:59 PM (today) | Correction 18–20 Dec | Prelims CBT Feb 2027 (date TBA)",
+          "body": "The Agricultural Scientists Recruitment Board (ASRB) is filling 1,393 technical posts of the Indian Council of Agricultural Research (ICAR) through the Centralized Combined Examination 2026 — 1,254 Technical Assistant (T-3) posts in ICAR institutes and 139 Senior Technical Assistant (T-4) posts in Krishi Vigyan Kendras (tentative counts). Notification F. No. 2(2)/2025-Exam dated 11 November 2026; the form opened on 18 November and closes on 17 December 2026 at 11:59 PM, with the fee paid by the same time; a correction window runs 18–20 December. Graduates or diploma holders in agriculture, veterinary science, fisheries, home science, library science, computer applications or engineering, aged 21–30 as on 17 December 2026, can apply. Pay: T-3 Level 5 (₹29,200–92,300), T-4 Level 6 (₹35,400–1,12,400). Selection is a qualifying preliminary CBT followed by a mains CBT — there is no interview.",
+          "url": "https://asrb.org.in/"
+        },
+        {
+          "title": "AFCAT 01/2027 (Indian Air Force) — 284 posts",
+          "meta": "Last date EXTENDED to 18 Dec 2026 (was 11 Dec) | Graduate | AFCAT + AFSB",
+          "body": "The Indian Air Force has invited applications for AFCAT 01/2027 — 284 posts in the flying and ground duty branches. Flying branch needs a graduate degree (60%) with Maths and Physics at Class 12; ground duty (technical and non-technical) has its own degree requirements. Age 20–24 for flying and 20–26 for ground duty. The closing date was extended from 11 December to 18 December 2026 — the extension was read on the official portal afcat.edcil.co.in on 12 December 2026. Selection: AFCAT written test, then the AFSB interview and medicals.",
+          "url": "https://afcat.edcil.co.in/"
+        },
+        {
+          "title": "APPSC Group II — 720 posts (Notification 37/2026)",
+          "meta": "Last date EXTENDED to 21 Dec 2026, 11:59 PM (was 11 Dec) | Graduate | Andhra Pradesh",
+          "body": "Andhra Pradesh Public Service Commission Group II recruitment, Notification 37/2026 — 720 posts for graduates. The last date was extended from 11 December to 21 December 2026 at 11:59 PM (read on psc.ap.gov.in on 12 December 2026). Screening/written test dates are announced separately by the Commission; check the notification for the post-wise age and pay.",
+          "url": "https://psc.ap.gov.in/"
+        },
+        {
+          "title": "Karnataka Fire Fighter, Fire Station Officer and Forest Guard — 940 posts",
+          "meta": "Apply by 22 Dec 2026 (Forest Guard fee by 23 Dec) | 10th pass to graduate | KEA / KSFES",
+          "body": "Karnataka has three windows closing together on 22 December 2026 through KEA: Fire Fighter 470 posts (Class 10 pass), Fire Station Officer 20 posts (graduate) and Forest Guard 450 posts (Class 12 pass, fee accepted till 23 December). Physical standards and endurance tests apply to all three, so read the notification before applying. Dates read on the KEA portal on 12 December 2026.",
+          "url": "https://cetonline.karnataka.gov.in/kea/"
+        },
+        {
+          "title": "JKSSB Junior Engineer (Mechanical) — 127 posts (Advt 10)",
+          "meta": "Apply by 22 Dec 2026, 11:59 PM | Diploma in Mechanical | Jammu and Kashmir",
+          "body": "Jammu and Kashmir Services Selection Board advertisement 10 of 2026 — 127 Junior Engineer (Mechanical) posts for diploma holders. Online applications close on 22 December 2026 at 11:59 PM (read on jkssb.nic.in on 12 December 2026). Domicile and qualification conditions are as per the advertisement.",
+          "url": "https://jkssb.nic.in/"
+        },
+        {
+          "title": "CLAT 2027 — result awaited (no official date)",
+          "meta": "Result NOT announced as of 17 Dec 2026 | Provisional key 9 Dec; objections closed 11 Dec | Final key expected with the result",
+          "body": "CLAT 2027 was held on 6 December 2026 (2–4 PM, offline). The Consortium released the provisional answer key on 9 December and closed objections on 11 December. As of 17 December 2026 no result and no final answer key had been published, and the Consortium has announced no result date — the '17 December' figure in the media is a past-year pattern, not a notice. Counselling will run in five rounds after the result.",
+          "url": "https://consortiumofnlus.ac.in/"
+        },
         {
           "title": "Indian Coast Guard Assistant Commandant 01/2028 — 170 posts (GD and Technical)",
           "meta": "Apply 14–27 Dec 2026 | Portal opening delayed (ICG notice) | CGCAT 16 Jan 2027 (tentative)",
