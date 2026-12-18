@@ -5,7 +5,7 @@
   "sections": [
     {
       "heading": "Which exam is on which date (Oct 2026 – Apr 2027)",
-      "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 17 Dec 2026.",
+      "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 18 Dec 2026.",
       "icon": "calendar",
       "items": [
         {
@@ -315,6 +315,12 @@
           "url": "https://csirnet.nta.ac.in/"
         },
         {
+          "title": "20 Dec 2026",
+          "meta": "CONFIRMED (IBPS tentative calendar 2026-27 dated 16 Jan 2026; call letters 15–20 Dec 2026)",
+          "body": "IBPS RRB Officers Scale I, II and III main examination (CRP-RRBs-XV) — one shift, 8:05–10:05 AM; 4,256 Officer Scale I posts. Prelims result was out 11 Dec and the call letter can be downloaded till 20 Dec. The RRB Office Assistant main exam is on 30 Jan 2027.",
+          "url": "https://www.ibps.in/"
+        },
+        {
           "title": "20 Dec 2026 – 13 Jan 2027",
           "meta": "CONFIRMED (AP School Education Dept notification, 4 Nov 2026)",
           "body": "APTRT-2026 (AP DSC) computer-based test window for the 2,721 teacher posts.",
@@ -461,7 +467,7 @@
       "items": [
         {
           "title": "ICAR-ASRB Technical Assistant (T-3) and Senior Technical Assistant (T-4) — 1,393 posts",
-          "meta": "Apply by 17 Dec 2026, 11:59 PM (today) | Correction 18–20 Dec | Prelims CBT Feb 2027 (date TBA)",
+          "meta": "CLOSED 17 Dec 2026, 11:59 PM | Correction 18–20 Dec | Prelims CBT Feb 2027 (date TBA)",
           "body": "The Agricultural Scientists Recruitment Board (ASRB) is filling 1,393 technical posts of the Indian Council of Agricultural Research (ICAR) through the Centralized Combined Examination 2026 — 1,254 Technical Assistant (T-3) posts in ICAR institutes and 139 Senior Technical Assistant (T-4) posts in Krishi Vigyan Kendras (tentative counts). Notification F. No. 2(2)/2025-Exam dated 11 November 2026; the form opened on 18 November and closes on 17 December 2026 at 11:59 PM, with the fee paid by the same time; a correction window runs 18–20 December. Graduates or diploma holders in agriculture, veterinary science, fisheries, home science, library science, computer applications or engineering, aged 21–30 as on 17 December 2026, can apply. Pay: T-3 Level 5 (₹29,200–92,300), T-4 Level 6 (₹35,400–1,12,400). Selection is a qualifying preliminary CBT followed by a mains CBT — there is no interview.",
           "url": "https://asrb.org.in/"
         },
