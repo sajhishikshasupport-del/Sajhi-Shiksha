@@ -5,7 +5,7 @@
   "sections": [
     {
       "heading": "Which exam is on which date (Oct 2026 – Apr 2027)",
-      "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 18 Dec 2026.",
+      "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 21 Dec 2026.",
       "icon": "calendar",
       "items": [
         {
@@ -311,8 +311,20 @@
         {
           "title": "14–18 and 21 Dec 2026",
           "meta": "CONFIRMED",
-          "body": "UGC NET December 2026 (revised dates announced 26 Oct), 87 subjects. The admit card was released on 8 December 2026 (NTA notice of 8 December; the bulletin had said 7 December) and is issued phase-wise according to each candidate's exam date. Two shifts daily, 9 AM-12 noon and 3-6 PM; gates close 30 minutes before the shift. Status on 17 December 2026: the 14, 15 and 16 December days are over; papers continue on 17, 18 and 21 December, and NTA has made no change to the published schedule.",
+          "body": "UGC NET December 2026 (revised dates announced 26 Oct), 87 subjects, in two shifts daily (9 AM-12 noon and 3-6 PM) across six days: 14, 15, 16, 17, 18 and 21 December. Admit card released 8 December 2026 and issued phase-wise by exam date. 21 December is the FINAL day: 20 subjects sit that day, and the Rajasthani paper (subject code 43) is being re-held in the afternoon shift because of a technical glitch in the display of the Hindi version of Paper I on 16 December; affected candidates carry their old 16 December admit card to the same centre. NTA released a separate schedule for 21 December (notice of 18 December) because the Joint CSIR-UGC NET was held on 19 December.",
           "url": "https://ugcnet.nta.ac.in/"
+        },
+        {
+          "title": "21 Dec 2026",
+          "meta": "CONFIRMED (NTA notice, 18 Dec 2026)",
+          "body": "Final day of UGC NET December 2026 - 20 subjects in two shifts (9 AM-12 noon and 3-6 PM). The Rajasthani paper (code 43) is re-held in the afternoon shift today after the 16 December technical glitch in the Hindi version of Paper I. Today is also the last date for APPSC Group II (720 posts, Andhra Pradesh) at 11:59 PM, with no further extension.",
+          "url": "https://ugcnet.nta.nic.in/"
+        },
+        {
+          "title": "22 Dec 2026",
+          "meta": "CONFIRMED (UPSC notifications of 2 Dec 2026; SSC corrigendum of 4 Dec 2026)",
+          "body": "Last date to apply for UPSC NDA (I) and CDS (I) 2027 at 6 PM - 394 NDA posts and 451 CDS posts, exam 11 April 2027. The same day is the last date for SSC Stenographer Grade 'C' LDCE 2026 (11 PM) and for the Karnataka Fire Fighter, Fire Station Officer and Forest Guard windows (940 posts, KEA).",
+          "url": "https://upsc.gov.in/"
         },
         {
           "title": "19, 22, 27 Dec 2026",
@@ -472,6 +484,12 @@
       "icon": "alarm",
       "items": [
         {
+          "title": "SSC Stenographer Grade 'C' LDCE 2026",
+          "meta": "Apply by 22 Dec 2026, 11 PM | Serving government employees only | SSC corrigendum of 4 Dec 2026",
+          "body": "The Staff Selection Commission extended the closing date for the Grade 'C' Stenographers Limited Departmental Competitive Examination (LDCE) 2026 to 22 December 2026, 11 PM (corrigendum dated 4 December 2026; the original notice was published on 17 November 2026). This is a departmental exam for serving government employees, not an open recruitment for fresh candidates.",
+          "url": "https://ssc.gov.in/"
+        },
+        {
           "title": "ICAR-ASRB Technical Assistant (T-3) and Senior Technical Assistant (T-4) — 1,393 posts",
           "meta": "CLOSED 17 Dec 2026, 11:59 PM | Correction 18–20 Dec | Prelims CBT Feb 2027 (date TBA)",
           "body": "The Agricultural Scientists Recruitment Board (ASRB) is filling 1,393 technical posts of the Indian Council of Agricultural Research (ICAR) through the Centralized Combined Examination 2026 — 1,254 Technical Assistant (T-3) posts in ICAR institutes and 139 Senior Technical Assistant (T-4) posts in Krishi Vigyan Kendras (tentative counts). Notification F. No. 2(2)/2025-Exam dated 11 November 2026; the form opened on 18 November and closes on 17 December 2026 at 11:59 PM, with the fee paid by the same time; a correction window runs 18–20 December. Graduates or diploma holders in agriculture, veterinary science, fisheries, home science, library science, computer applications or engineering, aged 21–30 as on 17 December 2026, can apply. Pay: T-3 Level 5 (₹29,200–92,300), T-4 Level 6 (₹35,400–1,12,400). Selection is a qualifying preliminary CBT followed by a mains CBT — there is no interview.",
@@ -485,8 +503,8 @@
         },
         {
           "title": "APPSC Group II — 720 posts (Notification 37/2026)",
-          "meta": "Last date EXTENDED to 21 Dec 2026, 11:59 PM (was 11 Dec) | Graduate | Andhra Pradesh",
-          "body": "Andhra Pradesh Public Service Commission Group II recruitment, Notification 37/2026 — 720 posts for graduates. The last date was extended from 11 December to 21 December 2026 at 11:59 PM (read on psc.ap.gov.in on 12 December 2026). Screening/written test dates are announced separately by the Commission; check the notification for the post-wise age and pay.",
+          "meta": "CLOSED 21 Dec 2026, 11:59 PM - no further extension | 720 posts (471 executive + 249 non-executive) | Screening test 21 Feb 2027 | Graduate | Andhra Pradesh",
+          "body": "Andhra Pradesh Public Service Commission Group II recruitment, Notification 37/2026 - 720 posts for graduates (471 executive and 249 non-executive). The detailed notification of 10 November 2026 gave 11 December; a web note of 11 December extended it to 21 December 2026 at 11:59 PM, and the Commission said there would be no further extension. The screening test is on 21 February 2027 in offline OMR mode; the main examination date is not announced. Apply only after One Time Profile Registration (OTPR) on psc.ap.gov.in.",
           "url": "https://psc.ap.gov.in/"
         },
         {
@@ -629,8 +647,8 @@
         },
         {
           "title": "UGC NET December 2026 cycle",
-          "body": "Registration closed at 11:50 PM on 31 October 2026 (NTA notice of 27 October, no late fee). The application correction window was 2 to 4 November 2026. NTA released the advance exam-city intimation slip on 25 November 2026 (postponed from 23 November) - it names only the city and is not the admit card. NTA has also opened a window for candidates allotted a city outside their four preferences to choose another city. Admit card released on 8 December 2026 (NTA notice of 8 December) - a day after the 7 December date printed in the bulletin, and issued phase-wise by exam date; exam 14-18 and 21 December 2026 in two shifts daily (9 AM-12 noon and 3-6 PM) across 87 subjects; subject-wise schedule released 19 November 2026. Over nine lakh candidates registered. Carry the printed admit card with the undertaking and a photo ID; gates close 30 minutes before each shift.",
-          "meta": "Closed 31 Oct | City slip OUT 25 Nov | Admit card RELEASED 8 Dec 2026 | Exam 14-18 and 21 Dec 2026 | CONFIRMED (official NTA notices, Nov-Dec 2026)",
+          "body": "Registration closed at 11:50 PM on 31 October 2026 (NTA notice of 27 October, no late fee). The application correction window was 2 to 4 November 2026. NTA released the advance exam-city intimation slip on 25 November 2026 (postponed from 23 November) - it names only the city and is not the admit card. NTA has also opened a window for candidates allotted a city outside their four preferences to choose another city. Admit card released on 8 December 2026 (NTA notice of 8 December) - a day after the 7 December date printed in the bulletin, and issued phase-wise by exam date; exam 14-18 and 21 December 2026 in two shifts daily (9 AM-12 noon and 3-6 PM) across 87 subjects; subject-wise schedule released 19 November 2026. Over nine lakh candidates registered. Carry the printed admit card with the undertaking and a photo ID; gates close 30 minutes before each shift. 21 December 2026 is the final day: 20 subjects in two shifts, and the Rajasthani paper (code 43) is re-held that afternoon after the 16 December glitch in the Hindi version of Paper I - those candidates carry their old 16 December admit card and go to the same centre.",
+          "meta": "Closed 31 Oct | City slip OUT 25 Nov | Admit card 8 Dec 2026 | FINAL DAY 21 Dec 2026 (Rajasthani paper re-held) | CONFIRMED (official NTA notices, Nov-Dec 2026)",
           "url": "https://ugcnet.nta.ac.in/"
         },
         {
@@ -647,8 +665,8 @@
         },
         {
           "title": "NDA (I) and CDS (I) 2027 (UPSC)",
-          "body": "Notification released on 2 December 2026. NDA & NA (I): Class 12 pass or appearing — PCM compulsory for the Air Force, Navy and Naval Academy wings; unmarried male and female; fee ₹100 (SC/ST and females exempt). CDS (I): graduates and final-year students, for the IMA, INA, Air Force Academy and Officers' Training Academy courses. Both exams are on 11 April 2027.",
-          "meta": "Apply 2–22 Dec 2026 (6 PM) | Exam 11 Apr 2027 | CONFIRMED (official UPSC notifications No. 3/2027-NDA-I and 4/2027-CDS-I, 2 Dec 2026)",
+          "body": "Notification released on 2 December 2026. NDA & NA (I): Class 12 pass or appearing — PCM compulsory for the Air Force, Navy and Naval Academy wings; unmarried male and female; fee ₹100 (SC/ST and females exempt). CDS (I): graduates and final-year students, for the IMA, INA, Air Force Academy and Officers' Training Academy courses. Both exams are on 11 April 2027. The window closes at 6 PM on 22 December 2026. Posts: 394 in NDA & NA (I) and 451 in CDS (I) across the IMA, INA, Air Force Academy and Officers' Training Academy. CDS fee is Rs 200, waived for women, SC and ST candidates; first-time applicants must finish UPSC's One Time Registration before applying.",
+          "meta": "Apply 2-22 Dec 2026 (6 PM) - CLOSES TOMORROW | 394 NDA + 451 CDS posts | Exam 11 Apr 2027 | CONFIRMED (official UPSC notifications No. 3/2027-NDA-I and 4/2027-CDS-I, 2 Dec 2026)",
           "url": "https://upsc.gov.in/"
         },
         {
@@ -870,8 +888,8 @@
       "items": [
         {
           "title": "NEET UG 2027",
-          "body": "No official date exists. NTA's revised calendar of 26 October 2026 covers December 2026–April 2027 and does not list NEET UG. The exam-reform task force chaired by Nandan Nilekani, whose report was due in October 2026, has been given time till January 2027 (reported 1 November 2026), which makes a February 2027 notification the realistic window. Press reports say the panel is considering a phased move — computer-based and pen-and-paper shifts running side by side in 2027, with a full CBT switch possibly in 2028-29 — but this is reported, not decided. 2 May 2027 (first Sunday of May) is an estimate only. As of 25 November 2026 no 2027 bulletin or registration is out; NTA's NEET page shows the information bulletin in February 2027 and the exam on the first Sunday of May 2027 (a pattern, not a notified date). On 24 November, government sources were reported saying the Centre may let candidates choose between CBT and pen-and-paper for 2027 — reported, not decided. On 10 December 2026 NTA opened a dedicated NEET UG 2027 page at nta.gov.in/exams/neet with a candidate-journey section, a dates section and syllabus/PYQ pages. It carries no exam date, no registration date and no exam mode yet, so nothing above changes.",
-          "meta": "Notification NOT ANNOUNCED (Feb 2027 now likely) | Exam NOT ANNOUNCED (early May 2027 is only an estimate) | CBT / hybrid / choice-of-mode still undecided (task force reports by Jan 2027)",
+          "body": "No official date exists. NTA's revised calendar of 26 October 2026 covers December 2026–April 2027 and does not list NEET UG. The exam-reform task force chaired by Nandan Nilekani, whose report was due in October 2026, has been given time till January 2027 (reported 1 November 2026), which makes a February 2027 notification the realistic window. Press reports say the panel is considering a phased move — computer-based and pen-and-paper shifts running side by side in 2027, with a full CBT switch possibly in 2028-29 — but this is reported, not decided. 2 May 2027 (first Sunday of May) is an estimate only. As of 25 November 2026 no 2027 bulletin or registration is out; NTA's NEET page shows the information bulletin in February 2027 and the exam on the first Sunday of May 2027 (a pattern, not a notified date). On 24 November, government sources were reported saying the Centre may let candidates choose between CBT and pen-and-paper for 2027 — reported, not decided. On 10 December 2026 NTA opened a dedicated NEET UG 2027 page at nta.gov.in/exams/neet with a candidate-journey section, a dates section and syllabus/PYQ pages. It carries no exam date, no registration date and no exam mode yet, so nothing above changes. Update 21 December 2026: NTA has floated a fresh tender (issued Sunday 20 December 2026) to empanel agencies for conducting large online exams of more than one lakh candidates, with mandatory cybersecurity audits - a preparatory step for computer-based testing, not a decision on the mode (ThePrint, 21 December 2026). The Nilekani task force (HPTF) has until 28 December 2026 to submit its report; it has consulted about 19 states and Union Territories and is reported to be leaning towards a hybrid model in which candidates choose between pen-and-paper and CBT for the first few years (Indian Express, 16 December 2026). The Supreme Court hears the matter again in the second week of January 2027, and NTA officials say the NEET UG 2027 date sheet and schedule will be notified by the end of January 2027; the exam is expected in May 2027.",
+          "meta": "Notification NOT ANNOUNCED (dates expected by end-Jan 2027) | Exam NOT ANNOUNCED (May 2027 is an estimate) | CBT / hybrid / choice-of-mode still undecided (HPTF report due 28 Dec 2026)",
           "url": "https://neet.nta.nic.in/"
         },
         {
@@ -920,7 +938,7 @@
         {
           "title": "NDA and CDS (I) 2027",
           "body": "Defence entry after Class 12 (NDA) and after graduation (CDS), conducted by UPSC.",
-          "meta": "Apply 2–22 Dec 2026 | Exam 11 Apr 2027 | CONFIRMED (UPSC calendar)",
+          "meta": "Apply 2-22 Dec 2026 (closes tomorrow, 6 PM) | Exam 11 Apr 2027 | CONFIRMED (UPSC calendar)",
           "url": "https://upsc.gov.in/"
         }
       ]
@@ -944,8 +962,8 @@
         },
         {
           "title": "UGC NET (December 2026)",
-          "body": "Qualifies candidates for assistant professor and junior research fellowship roles. Registration closed on 31 October 2026; correction window was 2-4 November 2026; the advance exam-city slip was released on 25 November 2026 (postponed from 23 November) and NTA has opened a window to change city if the allotted city is outside your four preferences; admit card released 8 December 2026; exam 14-18 and 21 December 2026, two shifts daily.",
-          "meta": "City slip OUT 25 Nov | Admit card OUT 8 Dec | Exam 14-18 and 21 Dec 2026 | CONFIRMED (official)",
+          "body": "Qualifies candidates for assistant professor and junior research fellowship roles. Registration closed on 31 October 2026; correction window was 2-4 November 2026; the advance exam-city slip was released on 25 November 2026 (postponed from 23 November) and NTA has opened a window to change city if the allotted city is outside your four preferences; admit card released 8 December 2026; exam 14-18 and 21 December 2026, two shifts daily. The final day is 21 December 2026, when the Rajasthani paper is re-held in the afternoon shift.",
+          "meta": "City slip 25 Nov | Admit card 8 Dec | Exam 14-18 and 21 Dec 2026 (final day 21 Dec) | CONFIRMED (official)",
           "url": "https://ugcnet.nta.ac.in/"
         },
         {
@@ -1017,7 +1035,7 @@
         },
         {
           "title": "When is NEET UG 2027?",
-          "body": "Notification not out as of 25 November 2026. NTA's NEET page shows the information bulletin in February 2027 and the exam on the first Sunday of May 2027 (a pattern, not a notified date). The CBT-or-paper decision is still with the Nilekani task force, which reports by January 2027.",
+          "body": "Notification not out as of 21 December 2026. NTA officials say the NEET UG 2027 date sheet and schedule will be notified by the end of January 2027, and the exam is expected in May 2027. The CBT-or-paper decision is still open: the Nilekani task force reports by 28 December 2026 and the Supreme Court hears the matter again in the second week of January 2027.",
           "meta": "EXPECTED / NOT ANNOUNCED",
           "url": "https://neet.nta.nic.in/"
         },
