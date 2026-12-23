@@ -410,10 +410,9 @@ export const DocumentList: React.FC<DocumentListProps> = ({ contents }) => {
             })),
             ...(unassigned.length ? [{ key: 'other', label: 'More Holiday Homework', docs: unassigned }] : []),
         ];
-        // Ek time par ek hi break khula rehta hai. Default: Winter Break (current
-        // season); agar winter docs na hon to pehla section.
-        const defaultOpen = sections.find((sec) => sec.key === 'winter')?.key ?? sections[0]?.key ?? '';
-        return <BreakAccordion sections={sections} defaultOpen={defaultOpen} />;
+        // Ek time par ek hi break khula rehta hai. Shuru me KOI section khula
+        // nahi hota — user jise chahe khole (Sir ka order, 23 Dec 2026).
+        return <BreakAccordion sections={sections} defaultOpen="" />;
     }
 
     return (
