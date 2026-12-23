@@ -112,6 +112,9 @@ export interface DriveDocument {
     mimeType: string;
     modifiedDate?: string;
     className?: string;
+    /** Which school break the homework belongs to: summer | autumn | winter.
+     *  Only used by leaves that group by break (Holiday Homework). */
+    break?: string;
     description?: string;
 }
 
@@ -227,26 +230,19 @@ const DocCard: React.FC<{ doc: DriveDocument; showClass?: boolean }> = ({ doc, s
     );
 };
 
-export const DocumentList: React.FC<DocumentListProps> = ({ contents }) => {
-    const sorted = [...contents.documents].sort(
-        (a, b) => (b.modifiedDate || '').localeCompare(a.modifiedDate || '')
-    );
-    if (sorted.length === 0) {
-        return <EmptyState title="No documents yet" message="Documents will appear here once added." />;
-    }
+const BREAK_ORDER = ['summer', 'autumn', 'winter'];
+const BREAK_LABELS: Record<string, string> = {
+    summer: 'Summer Vacation',
+    autumn: 'Autumn Break',
+    winter: 'Winter Break',
+};
 
-    if (!sorted.some((d) => d.className)) {
-        return (
-            <Box sx={{ display: 'grid', gap: 2 }}>
-                {sorted.map((doc) => (
-                    <DocCard key={doc.id} doc={doc} showClass />
-                ))}
-            </Box>
-        );
-    }
+const sortLatestFirst = (docs: DriveDocument[]): DriveDocument[] =>
+    [...docs].sort((a, b) => (b.modifiedDate || '').localeCompare(a.modifiedDate || ''));
 
+const groupByClass = (docs: DriveDocument[]): { groups: Map<string, DriveDocument[]>; orderedKeys: string[] } => {
     const groups = new Map<string, DriveDocument[]>();
-    for (const doc of sorted) {
+    for (const doc of docs) {
         const key = effectiveClassName(doc) || 'Other';
         if (!groups.has(key)) groups.set(key, []);
         (groups.get(key) as DriveDocument[]).push(doc);
@@ -259,30 +255,30 @@ export const DocumentList: React.FC<DocumentListProps> = ({ contents }) => {
         if (ib !== -1) return 1;
         return a.localeCompare(b);
     });
+    return { groups, orderedKeys };
+};
 
+const jumpChipSx = {
+    fontFamily: FONT_MONO, fontWeight: 700, fontSize: '0.8rem',
+    bgcolor: 'var(--color-bg)', color: 'var(--color-text)',
+    border: `2px solid ${BORDER}`, boxShadow: `2px 2px 0px ${SHADOW}`,
+    '&:hover': { bgcolor: 'var(--color-yellow)', color: '#1A1A1A' },
+};
+
+const ClassSections: React.FC<{ docs: DriveDocument[]; nested?: boolean }> = ({ docs, nested }) => {
+    const { groups, orderedKeys } = groupByClass(docs);
     return (
-        <Box>
-            <Box sx={{ display: 'flex', gap: 1, flexWrap: 'wrap', mb: 3 }} role="navigation" aria-label="Jump to class">
-                {orderedKeys.map((k) => (
-                    <Chip
-                        key={k}
-                        component="a"
-                        href={`#${classSlug(k)}`}
-                        clickable
-                        label={`${k} (${(groups.get(k) as DriveDocument[]).length})`}
-                        sx={{
-                            fontFamily: FONT_MONO, fontWeight: 700, fontSize: '0.8rem',
-                            bgcolor: 'var(--color-bg)', color: 'var(--color-text)',
-                            border: `2px solid ${BORDER}`, boxShadow: `2px 2px 0px ${SHADOW}`,
-                            '&:hover': { bgcolor: 'var(--color-yellow)', color: '#1A1A1A' },
-                        }}
-                    />
-                ))}
-            </Box>
+        <>
             {orderedKeys.map((k) => (
-                <Box key={k} component="section" id={classSlug(k)} sx={{ mb: 4, scrollMarginTop: '16px' }}>
+                <Box key={k} component="section" id={classSlug(k)} sx={{ mb: nested ? 3 : 4, scrollMarginTop: '16px' }}>
                     <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5, mb: 2 }}>
-                        <Typography sx={{ fontFamily: FONT_HEADING, fontWeight: 800, fontSize: { xs: '1.2rem', md: '1.45rem' } }}>
+                        <Typography
+                            component="h3"
+                            sx={{
+                                fontFamily: FONT_HEADING, fontWeight: 800,
+                                fontSize: nested ? { xs: '1.05rem', md: '1.2rem' } : { xs: '1.2rem', md: '1.45rem' },
+                            }}
+                        >
                             {k}
                         </Typography>
                         <Box
@@ -301,6 +297,102 @@ export const DocumentList: React.FC<DocumentListProps> = ({ contents }) => {
                     </Box>
                 </Box>
             ))}
+        </>
+    );
+};
+
+export const DocumentList: React.FC<DocumentListProps> = ({ contents }) => {
+    const sorted = sortLatestFirst(contents.documents);
+    if (sorted.length === 0) {
+        return <EmptyState title="No documents yet" message="Documents will appear here once added." />;
+    }
+
+    if (!sorted.some((d) => d.className)) {
+        return (
+            <Box sx={{ display: 'grid', gap: 2 }}>
+                {sorted.map((doc) => (
+                    <DocCard key={doc.id} doc={doc} showClass />
+                ))}
+            </Box>
+        );
+    }
+
+    // Leaves whose documents carry a `break` value (Holiday Homework) are grouped
+    // break-wise first (Summer -> Autumn -> Winter) and class-wise inside each break.
+    const breakKey = (doc: DriveDocument): string => (doc.break || '').toLowerCase();
+    const knownBreaks = BREAK_ORDER.filter((b) => sorted.some((d) => breakKey(d) === b));
+
+    if (knownBreaks.length > 0) {
+        const unassigned = sorted.filter((d) => !BREAK_ORDER.includes(breakKey(d)));
+        const sections = [
+            ...knownBreaks.map((b) => ({
+                key: b,
+                label: BREAK_LABELS[b],
+                docs: sorted.filter((d) => breakKey(d) === b),
+            })),
+            ...(unassigned.length ? [{ key: 'other', label: 'More Holiday Homework', docs: unassigned }] : []),
+        ];
+
+        return (
+            <Box>
+                <Box sx={{ display: 'flex', gap: 1, flexWrap: 'wrap', mb: 3 }} role="navigation" aria-label="Jump to break">
+                    {sections.map((sec) => (
+                        <Chip
+                            key={sec.key}
+                            component="a"
+                            href={`#break-${sec.key}`}
+                            clickable
+                            label={`${sec.label} (${sec.docs.length})`}
+                            sx={jumpChipSx}
+                        />
+                    ))}
+                </Box>
+                {sections.map((sec) => (
+                    <Box
+                        key={sec.key}
+                        component="section"
+                        id={`break-${sec.key}`}
+                        sx={{
+                            mb: 5, p: { xs: 2, md: 3 },
+                            border: `3px solid ${BORDER}`, boxShadow: `4px 4px 0px ${SHADOW}`,
+                            bgcolor: 'var(--color-bg)', scrollMarginTop: '16px',
+                        }}
+                    >
+                        <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5, mb: 2.5, flexWrap: 'wrap' }}>
+                            <Typography component="h2" sx={{ fontFamily: FONT_HEADING, fontWeight: 800, fontSize: { xs: '1.35rem', md: '1.7rem' } }}>
+                                {sec.label}
+                            </Typography>
+                            <Box
+                                sx={{
+                                    px: 1.5, py: 0.3, bgcolor: 'var(--color-yellow)', border: `2px solid ${BORDER}`,
+                                    fontFamily: FONT_MONO, fontWeight: 700, fontSize: '0.75rem', color: '#1A1A1A',
+                                }}
+                            >
+                                {sec.docs.length} files
+                            </Box>
+                        </Box>
+                        <ClassSections docs={sec.docs} nested />
+                    </Box>
+                ))}
+            </Box>
+        );
+    }
+
+    return (
+        <Box>
+            <Box sx={{ display: 'flex', gap: 1, flexWrap: 'wrap', mb: 3 }} role="navigation" aria-label="Jump to class">
+                {groupByClass(sorted).orderedKeys.map((k) => (
+                    <Chip
+                        key={k}
+                        component="a"
+                        href={`#${classSlug(k)}`}
+                        clickable
+                        label={`${k} (${(groupByClass(sorted).groups.get(k) as DriveDocument[]).length})`}
+                        sx={jumpChipSx}
+                    />
+                ))}
+            </Box>
+            <ClassSections docs={sorted} />
         </Box>
     );
 };
