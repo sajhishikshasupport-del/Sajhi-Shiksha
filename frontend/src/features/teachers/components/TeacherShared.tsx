@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useNavigate } from '@tanstack/react-router';
 import { Box, Typography, Button, Chip } from '@mui/material';
 import { ArrowBackIcon, SearchOffIcon, OpenInNewIcon, DownloadIcon, PictureAsPdfIcon, ArrowForwardIcon, ChevronRightIcon, DescriptionIcon, InsertDriveFileIcon, ErrorOutlineOutlinedIcon } from '@/components/Icons';
@@ -301,6 +301,84 @@ const ClassSections: React.FC<{ docs: DriveDocument[]; nested?: boolean }> = ({ 
     );
 };
 
+interface BreakSection {
+    key: string;
+    label: string;
+    docs: DriveDocument[];
+}
+
+// Break-wise sections that open on click (ek time par ek hi khula). Header par
+// saaf hint rehta hai ki click karne se holiday homework files milengi.
+const BreakAccordion: React.FC<{ sections: BreakSection[]; defaultOpen: string }> = ({ sections, defaultOpen }) => {
+    const [openKey, setOpenKey] = useState<string>(defaultOpen);
+    return (
+        <Box>
+            {sections.map((sec) => {
+                const isOpen = openKey === sec.key;
+                return (
+                    <Box
+                        key={sec.key}
+                        component="section"
+                        id={`break-${sec.key}`}
+                        sx={{
+                            mb: 3, border: `3px solid ${BORDER}`, boxShadow: `4px 4px 0px ${SHADOW}`,
+                            bgcolor: 'var(--color-bg)', scrollMarginTop: '16px',
+                        }}
+                    >
+                        <Box
+                            role="button"
+                            tabIndex={0}
+                            aria-expanded={isOpen}
+                            aria-controls={`break-panel-${sec.key}`}
+                            onClick={() => setOpenKey(isOpen ? '' : sec.key)}
+                            onKeyDown={(e) => {
+                                if (e.key === 'Enter' || e.key === ' ') {
+                                    e.preventDefault();
+                                    setOpenKey(isOpen ? '' : sec.key);
+                                }
+                            }}
+                            sx={{
+                                display: 'flex', alignItems: 'center', gap: 1.5, flexWrap: 'wrap',
+                                p: { xs: 1.5, md: 2 }, cursor: 'pointer',
+                                borderBottom: isOpen ? `3px solid ${BORDER}` : 'none',
+                                '&:hover': { bgcolor: 'var(--color-yellow)' },
+                                '&:focus-visible': { outline: '3px solid var(--color-yellow)', outlineOffset: '-3px' },
+                            }}
+                        >
+                            <ChevronRightIcon
+                                sx={{
+                                    fontSize: 26, transition: 'transform 0.2s',
+                                    transform: isOpen ? 'rotate(90deg)' : 'none',
+                                }}
+                                aria-hidden="true"
+                            />
+                            <Typography component="h2" sx={{ fontFamily: FONT_HEADING, fontWeight: 800, fontSize: { xs: '1.15rem', md: '1.5rem' } }}>
+                                {sec.label}
+                            </Typography>
+                            <Typography sx={{ fontFamily: FONT_MONO, fontWeight: 700, fontSize: { xs: '0.75rem', md: '0.8rem' }, color: 'var(--color-text-secondary)' }}>
+                                {isOpen ? '(click here to close)' : '(click here to see the holiday homework)'}
+                            </Typography>
+                            <Box
+                                sx={{
+                                    px: 1.5, py: 0.3, bgcolor: 'var(--color-pink)', border: `2px solid ${BORDER}`,
+                                    fontFamily: FONT_MONO, fontWeight: 700, fontSize: '0.75rem',
+                                }}
+                            >
+                                {sec.docs.length} files
+                            </Box>
+                        </Box>
+                        {isOpen && (
+                            <Box id={`break-panel-${sec.key}`} sx={{ p: { xs: 1.5, md: 2.5 } }}>
+                                <ClassSections docs={sec.docs} nested />
+                            </Box>
+                        )}
+                    </Box>
+                );
+            })}
+        </Box>
+    );
+};
+
 export const DocumentList: React.FC<DocumentListProps> = ({ contents }) => {
     const sorted = sortLatestFirst(contents.documents);
     if (sorted.length === 0) {
@@ -327,55 +405,15 @@ export const DocumentList: React.FC<DocumentListProps> = ({ contents }) => {
         const sections = [
             ...knownBreaks.map((b) => ({
                 key: b,
-                label: BREAK_LABELS[b],
+                label: BREAK_LABELS[b] ?? b,
                 docs: sorted.filter((d) => breakKey(d) === b),
             })),
             ...(unassigned.length ? [{ key: 'other', label: 'More Holiday Homework', docs: unassigned }] : []),
         ];
-
-        return (
-            <Box>
-                <Box sx={{ display: 'flex', gap: 1, flexWrap: 'wrap', mb: 3 }} role="navigation" aria-label="Jump to break">
-                    {sections.map((sec) => (
-                        <Chip
-                            key={sec.key}
-                            component="a"
-                            href={`#break-${sec.key}`}
-                            clickable
-                            label={`${sec.label} (${sec.docs.length})`}
-                            sx={jumpChipSx}
-                        />
-                    ))}
-                </Box>
-                {sections.map((sec) => (
-                    <Box
-                        key={sec.key}
-                        component="section"
-                        id={`break-${sec.key}`}
-                        sx={{
-                            mb: 5, p: { xs: 2, md: 3 },
-                            border: `3px solid ${BORDER}`, boxShadow: `4px 4px 0px ${SHADOW}`,
-                            bgcolor: 'var(--color-bg)', scrollMarginTop: '16px',
-                        }}
-                    >
-                        <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5, mb: 2.5, flexWrap: 'wrap' }}>
-                            <Typography component="h2" sx={{ fontFamily: FONT_HEADING, fontWeight: 800, fontSize: { xs: '1.35rem', md: '1.7rem' } }}>
-                                {sec.label}
-                            </Typography>
-                            <Box
-                                sx={{
-                                    px: 1.5, py: 0.3, bgcolor: 'var(--color-yellow)', border: `2px solid ${BORDER}`,
-                                    fontFamily: FONT_MONO, fontWeight: 700, fontSize: '0.75rem', color: '#1A1A1A',
-                                }}
-                            >
-                                {sec.docs.length} files
-                            </Box>
-                        </Box>
-                        <ClassSections docs={sec.docs} nested />
-                    </Box>
-                ))}
-            </Box>
-        );
+        // Ek time par ek hi break khula rehta hai. Default: Winter Break (current
+        // season); agar winter docs na hon to pehla section.
+        const defaultOpen = sections.find((sec) => sec.key === 'winter')?.key ?? sections[0]?.key ?? '';
+        return <BreakAccordion sections={sections} defaultOpen={defaultOpen} />;
     }
 
     return (
