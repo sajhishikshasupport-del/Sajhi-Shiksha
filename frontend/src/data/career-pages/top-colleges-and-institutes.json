@@ -4,6 +4,63 @@
   "intro_full": "The National Institutional Ranking Framework (NIRF), run by the Ministry of Education, ranks Indian institutions every year across categories: universities, colleges, engineering, medical, law, management, pharmacy and more. This page lists the highest-ranked institutions in each category from the NIRF 2025 rankings, with the entrance route where one applies. Use it to build a shortlist — not to make the final choice. A ranking tells you about an institution's overall standing; it does not tell you whether a particular course, fee level or campus suits your child. Always check the official website for programmes, eligibility, fees and admission dates before applying. NIRF 2026 is still not out, so 2025 remains the latest official list. The Ministry of Education says the 2026 rankings are ready, but the Madras High Court's interim order (10 Dec 2026) bars publication in four categories — Overall, Engineering, Universities and Research Institutions — till 21 Dec 2026, and no release date has been announced. Treat any 'NIRF 2026 date' you see online as unconfirmed and check nirfindia.org.",
   "sections": [
     {
+      "heading": "Overall — top 10 (NIRF 2025)",
+      "body": "The NIRF 2025 Overall ranking puts every institution in one list, whatever its type — IITs, universities, medical institutes. It is the list most people mean by 'India's top colleges'.",
+      "icon": "award",
+      "items": [
+        {
+          "title": "Indian Institute of Technology Madras",
+          "body": "NIRF 2025: #1 overall for the seventh year running, and #1 in Engineering. Entry: JEE Main, then JEE Advanced.",
+          "meta": "Overall #1 | Engineering #1"
+        },
+        {
+          "title": "Indian Institute of Science, Bengaluru",
+          "body": "NIRF 2025: #2 overall, #1 university and #1 in research. Undergraduate entry is through IISc's own admission test.",
+          "meta": "Overall #2 | University #1"
+        },
+        {
+          "title": "Indian Institute of Technology Bombay",
+          "body": "NIRF 2025: #3 overall and #3 in Engineering. Entry: JEE Main, then JEE Advanced.",
+          "meta": "Overall #3 | Engineering #3"
+        },
+        {
+          "title": "Indian Institute of Technology Delhi",
+          "body": "NIRF 2025: #4 overall, #2 in Engineering and #4 in Management. Entry: JEE Main, then JEE Advanced.",
+          "meta": "Overall #4 | Engineering #2"
+        },
+        {
+          "title": "Indian Institute of Technology Kanpur",
+          "body": "NIRF 2025: #5 overall and #4 in Engineering. Entry: JEE Main, then JEE Advanced.",
+          "meta": "Overall #5 | Engineering #4"
+        },
+        {
+          "title": "Indian Institute of Technology Kharagpur",
+          "body": "NIRF 2025: #6 overall and #5 in Engineering. Entry: JEE Main, then JEE Advanced.",
+          "meta": "Overall #6 | Engineering #5"
+        },
+        {
+          "title": "Indian Institute of Technology Roorkee",
+          "body": "NIRF 2025: #7 overall. Entry: JEE Main, then JEE Advanced.",
+          "meta": "Overall #7"
+        },
+        {
+          "title": "All India Institute of Medical Sciences, New Delhi",
+          "body": "NIRF 2025: #8 overall and #1 in Medical. Entry: NEET-UG.",
+          "meta": "Overall #8 | Medical #1"
+        },
+        {
+          "title": "Jawaharlal Nehru University, New Delhi",
+          "body": "NIRF 2025: #9 overall and #2 university. Entry: CUET-UG.",
+          "meta": "Overall #9 | University #2"
+        },
+        {
+          "title": "Banaras Hindu University, Varanasi",
+          "body": "NIRF 2025: #10 overall. A central university; most undergraduate admissions are through CUET-UG.",
+          "meta": "Overall #10"
+        }
+      ]
+    },
+    {
       "heading": "Universities — top ranked (NIRF 2025)",
       "body": "Overall university rankings, covering teaching, research, graduation outcomes and perception.",
       "icon": "account-balance",
