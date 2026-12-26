@@ -5,7 +5,7 @@
   "sections": [
     {
       "heading": "Which exam is on which date (Oct 2026 – Apr 2027)",
-      "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 25 Dec 2026.",
+      "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 26 Dec 2026.",
       "icon": "calendar",
       "items": [
         {
@@ -101,7 +101,7 @@
         {
           "title": "11–30 Nov 2026",
           "meta": "CONFIRMED (AP School Education Dept notification, 4 Nov 2026)",
-          "body": "APTRT-2026 (Andhra Pradesh DSC) applications for 2,721 teacher posts — 2,111 regular School Assistant / SGT, 350 special education and 260 society posts. Mock test 5 Dec; hall ticket 14 Dec; computer-based test from 20 Dec 2026.",
+          "body": "APTRT-2026 (Andhra Pradesh DSC) applications for 2,721 teacher posts — 2,111 regular School Assistant / SGT, 350 special education and 260 society posts. Mock test 5 Dec; hall ticket 14 Dec; computer-based test from 26 Dec 2026 (revised; was 20 Dec).",
           "url": "https://schooledu.ap.gov.in/"
         },
         {
@@ -339,10 +339,10 @@
           "url": "https://www.ibps.in/"
         },
         {
-          "title": "20 Dec 2026 – 13 Jan 2027",
-          "meta": "CONFIRMED (AP School Education Dept notification, 4 Nov 2026)",
-          "body": "APTRT-2026 (AP DSC) computer-based test window for the 2,721 teacher posts.",
-          "url": "https://schooledu.ap.gov.in/"
+          "title": "26 Dec 2026 – 9 Jan 2027",
+          "meta": "CONFIRMED (DSC-2026 Convenor web note, 5 Dec 2026; official schedule — exam 26 Dec 2026 to 9 Jan 2027)",
+          "body": "APTRT-2026 (AP DSC) computer-based test window for the 2,721 teacher posts — REVISED start 26 Dec 2026 (was 20 Dec; Convenor's web note of 5 Dec 2026). Two sessions daily (9–11:30 AM/noon and 2–4:30/5 PM) at 103 centres in five States (92 in Andhra Pradesh, 11 outside). 97,727 candidates submitted 1,24,159 applications for the 2,721 posts; SGT papers on the first day (26 Dec) — attendance 92.43% (morning) and 93.10% (afternoon). Some reports said the window runs till 13 Jan 2027; the official schedule ends 9 Jan 2027.",
+          "url": "https://tet2dsc.apcfss.in/"
         },
         {
           "title": "27 Dec 2026",
@@ -493,6 +493,36 @@
           "meta": "CONFIRMED (NTA information bulletin, 24 Oct 2026)",
           "body": "JEE Main 2027 Session 1 admit card (NTA) — exam 20, 21, 22, 23, 24 and 28 January 2027.",
           "url": "https://jeemain.nta.nic.in/"
+        },
+        {
+          "title": "26–27 Dec 2026",
+          "meta": "CONFIRMED (BSEH exam schedule, 17 Nov 2026; press note 18 Dec 2026)",
+          "body": "Haryana Teacher Eligibility Test (HTET) 2026 — Level 3 (PGT) on 26 December 2026, 3–5:30 PM (77,059 candidates, 259 centres); Level 1 and Level 2 on 27 December 2026. BSEH has asked candidates to reach the centre 2 hours 10 minutes before the start (12:50 PM for Level 3) for frisking and biometric verification. Carry two colour printouts of the admit card, the original photo ID and a black ballpoint pen. Admit card download opened on 19 December 2026.",
+          "url": "https://bseh.org.in/"
+        },
+        {
+          "title": "26 Dec 2026",
+          "meta": "CONFIRMED (Karnataka School Education Dept, Dec 2026) — the new date is only tentative",
+          "body": "Karnataka's 2026-27 teacher recruitment exam (about 15,000 posts — PST, GPT, PE Grade 2, Computer Science Teacher, High School Teacher) has been POSTPONED again: it was to start on 18 January 2027 and is now proposed to start on 15 February 2027 (the department's order says 'by 15 February 2027'). Reason: a draft second amendment to the recruitment rules (age limit and minimum qualification), with objections open till 31 December 2026. 10,76,558 applications were received. A detailed revised timetable will come through a separate addendum notification on dosel.karnataka.gov.in. Treat 15 February as tentative, not a confirmed exam date.",
+          "url": "https://dosel.karnataka.gov.in/en"
+        },
+        {
+          "title": "24 Dec 2026",
+          "meta": "CONFIRMED (NTA notice, 24 Dec 2026)",
+          "body": "NTA launched 'My NTA Profile' — a lifetime registration for its exams. Register once at exams.nta.gov.in (OTP on mobile/email, details as on a government photo ID) and the same profile is used to apply for later NTA exams (CUET-UG, CUET-PG 2027, NEET-UG, UGC-NET and others). It is available now for CUET-PG 2027; fresh registrations for the other exams will move to it. JEE Main 2027 Session 1 applications already submitted are NOT transferred to the new system. NTA says the de-duplicated record will cut repeated form-filling and errors in name and date of birth.",
+          "url": "https://exams.nta.gov.in/"
+        },
+        {
+          "title": "31 Dec 2026",
+          "meta": "CONFIRMED (ERD Punjab public notice E-1267235/2026 (BD-5), 24 Dec 2026)",
+          "body": "Punjab Master Cadre 2026-27 — detailed advertisement for 5,051 teacher posts on erd.punjab.gov.in (4,501 Master Cadre across 10 subjects: Social Studies 1,293, Science 783, Mathematics 721, Punjabi 627, English 524, Physical Education 364, Hindi 153, Sanskrit 23, Home Science 10, Music 3; plus 550 Special Educator Teacher posts). The short public notice came on 24 December 2026. Application dates, fee, eligibility and exam pattern are not in the notice — they come with the detailed advertisement on 31 December 2026. The Punjab Cabinet approved a one-time 5-year upper age relaxation on 17 December 2026.",
+          "url": "https://erd.punjab.gov.in/"
+        },
+        {
+          "title": "2, 4–9, 11 Jan 2027",
+          "meta": "CONFIRMED (RRB city intimation slip, 26 Dec 2026)",
+          "body": "RRB NTPC (Undergraduate) CBT-1 for CEN 07/2026 — exam on 2, 4, 5, 6, 7, 8, 9 and 11 January 2027. The exam-city intimation slip was released on 26 December 2026 on the RRB candidate portal (registration number + date of birth). It shows only the allotted city and exam date — it is NOT the admit card; the admit card comes about four days before each candidate's exam date.",
+          "url": "https://www.rrbapply.gov.in/"
         }
       ]
     },
@@ -641,9 +671,9 @@
         },
         {
           "title": "APTRT-2026 / AP DSC — 2,721 teacher posts",
-          "meta": "Applications CLOSED 30 Nov 2026 | Apply 11–30 Nov 2026 | Exam from 20 Dec 2026 | CONFIRMED (official notification, 4 Nov 2026)",
-          "body": "Andhra Pradesh Teacher Recruitment Test: 2,111 regular School Assistant and Secondary Grade Teacher posts, 350 special education posts and 260 posts in educational societies (principals, PGTs, TGTs, physical directors). Online applications 11–30 November 2026; mock test 5 December, hall ticket 14 December, CBT from 20 December 2026.",
-          "url": "https://schooledu.ap.gov.in/"
+          "meta": "Applications CLOSED 30 Nov 2026 | Apply 11–30 Nov 2026 | Exam from 26 Dec 2026 (revised, was 20 Dec) | CONFIRMED (official notification, 4 Nov 2026; web note 5 Dec 2026)",
+          "body": "Andhra Pradesh Teacher Recruitment Test: 2,111 regular School Assistant and Secondary Grade Teacher posts, 350 special education posts and 260 posts in educational societies (principals, PGTs, TGTs, physical directors). Online applications 11–30 November 2026; mock test 5 December, hall ticket 14 December, CBT from 26 December 2026 (revised from 20 December by the Convenor's web note of 5 December 2026), exams till 9 January 2027.",
+          "url": "https://tet2dsc.apcfss.in/"
         },
         {
           "title": "OPSC Assistant Section Officer 2026 (Odisha) — 340 posts",
@@ -992,9 +1022,9 @@
       "items": [
         {
           "title": "APTRT-2026 (Andhra Pradesh DSC) — 2,721 teacher posts",
-          "meta": "Apply 11–30 Nov 2026 | Exam from 20 Dec 2026 | CONFIRMED (official)",
-          "body": "State teacher recruitment test for School Assistant, Secondary Grade Teacher and special education posts in Andhra Pradesh schools. The detailed notification was released on 4 November 2026.",
-          "url": "https://schooledu.ap.gov.in/"
+          "meta": "Apply 11–30 Nov 2026 | Exam from 26 Dec 2026 (revised) | CONFIRMED (official)",
+          "body": "State teacher recruitment test for School Assistant, Secondary Grade Teacher and special education posts in Andhra Pradesh schools. The detailed notification was released on 4 November 2026. The CBT starts on 26 December 2026 (revised from 20 December; web note of 5 December 2026).",
+          "url": "https://tet2dsc.apcfss.in/"
         },
         {
           "title": "CTET 2026",
@@ -1117,7 +1147,7 @@
         {
           "title": "Refreshed twice a week",
           "body": "This calendar is updated every Monday and Thursday, and whenever a new notification is issued. If you are reading it on a later date, verify the current position on the official website before applying.",
-          "meta": "Last refreshed 23 Nov 2026"
+          "meta": "Last refreshed 26 Dec 2026"
         }
       ]
     },
