@@ -5,7 +5,7 @@
   "sections": [
     {
       "heading": "Which exam is on which date (Oct 2026 – Apr 2027)",
-      "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 28 Dec 2026.",
+      "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 31 Dec 2026.",
       "icon": "calendar",
       "items": [
         {
@@ -571,6 +571,54 @@
           "meta": "CONFIRMED (UPESSC, Advt 10/2026)",
           "body": "UPTET 2026 exam — Paper I (Primary) and Paper II (Upper Primary).",
           "url": "https://upessc.up.gov.in/"
+        },
+        {
+          "title": "31 Dec 2026",
+          "meta": "CONFIRMED (NBEMS notice, 31 Dec 2026)",
+          "body": "NEET PG 2026 qualifying cut-off lowered by 10 percentile in every category — General/EWS 226 (40th percentile), General PwBD 209 (35th), SC/ST/OBC including PwBD 191 (30th), out of 720. Ranks do not change. MCC says it is awaiting the revised result from NBEMS for Round 3; the Round 3 result and new dates are not announced yet.",
+          "url": "https://natboard.edu.in/"
+        },
+        {
+          "title": "7 Jan – 5 Feb 2027",
+          "meta": "CONFIRMED (DSSSB Advertisement 07/2026, 30 Dec 2026)",
+          "body": "DSSSB advertisement 07/2026 — 1,994 posts in Delhi government departments: Nursing Officer 1,355, Statistical Assistant 140, Assistant Teacher (Nursery) 93, Librarian 96, Drawing Teacher 63, Music Teacher 23, PGT Computer Science 7, Junior Engineer (Horticulture) 1, Labour Welfare Superintendent 10, Junior Personal Assistant 7 and Sub Station Attendant Gr-II 87. Apply online from 7 January 2027 (12 noon) to 5 February 2027 (11:59 PM) on dsssonline.nic.in.",
+          "url": "https://dsssb.delhi.gov.in/"
+        },
+        {
+          "title": "11 Jan – 10 Feb 2027",
+          "meta": "CONFIRMED (ERD Punjab detailed advertisement, 31 Dec 2026)",
+          "body": "Punjab Master Cadre 2026-27 — detailed advertisement released on 31 December 2026 for 5,051 posts (4,425 fresh + 626 backlog; 4,501 Master Cadre across 10 subjects + 550 Special Educator). Apply online 11 January to 10 February 2027. Fee Rs 2,000 (General), Rs 1,000 (SC/ST). Eligibility: the prescribed degree, PSTET Paper 2 and Punjabi up to Matriculation. Age 18–37 as on 1 January 2026 plus a one-time 5-year upper-age relaxation. Selection: 150-mark written test + 50-mark Punjabi qualifying paper. Pay Rs 35,400.",
+          "url": "https://erd.punjab.gov.in/"
+        },
+        {
+          "title": "18 Jan 2027",
+          "meta": "CONFIRMED (CGSSB advertisement, 29 Dec 2026)",
+          "body": "CG Police 2026-27 (Chhattisgarh Staff Selection Board) — 5,659 posts: Constable GD district police 4,000, Constable GD Chhattisgarh Armed Force 1,417, Excise Constable 100, Jail Warder 100, Constable Band 14, Dog Squad 14, Horse Rider 4, Sipahi 10. Online applications 29 December 2026 to 18 January 2027 (5 PM); correction 19–21 January; written exam 4 April 2027 (10 AM–12:15 PM). Class 12 pass.",
+          "url": "https://cgssb.cgstate.gov.in/"
+        },
+        {
+          "title": "18 Jan – 18 Feb 2027",
+          "meta": "CONFIRMED (OSSSC advertisement, 30 Dec 2026)",
+          "body": "OSSSC Combined Recruitment Examination 2026 for Junior Assistant and Junior Assistant (Welfare) — 1,712 posts (1,409 + 303) in Odisha government departments. Online registration 18 January to 11 February 2027; online application last date 18 February 2027. Pay Rs 19,900–63,200.",
+          "url": "https://www.osssc.gov.in/"
+        },
+        {
+          "title": "22 Jan – 22 Feb 2027",
+          "meta": "CONFIRMED (OSSSC advertisement IIE-98/2026-4041/OSSSC, 30 Dec 2026)",
+          "body": "OSSSC Pharmacy Officer — 1,108 District Cadre Group-C posts in 21 district establishments under the Health and Family Welfare Department, Odisha. D.Pharm or B.Pharm with Odisha State Pharmacist Council registration. Online registration 22 January to 15 February 2027; online application last date 22 February 2027. Pay Level 7 (Rs 25,500–81,100).",
+          "url": "https://www.osssc.gov.in/"
+        },
+        {
+          "title": "30 Dec 2026 – 15 Jan 2027",
+          "meta": "CONFIRMED (KRFB advertisement CMD/KRFB/002/2026, 30 Dec 2026)",
+          "body": "Kerala Road Fund Board — 241 contract posts: Project Engineer 75 (B.Tech/B.E. Civil; Rs 42,000 a month) and Site Supervisor 166 (Civil diploma or degree; Rs 25,000 a month). Age up to 50. Apply online 30 December 2026 (10 AM) to 15 January 2027 (5 PM) on cmd.kerala.gov.in.",
+          "url": "https://cmd.kerala.gov.in/"
+        },
+        {
+          "title": "22 Feb – 23 Mar 2027",
+          "meta": "CONFIRMED (JKSSB Advertisement 18 of 2026, 30 Dec 2026)",
+          "body": "JKSSB — 132 posts in Jammu and Kashmir: Panchayat Secretary 51, Driver 55, Welfare Organiser 23, Junior Assistant 3. Apply online 22 February to 23 March 2027. Pay Rs 19,900–81,100.",
+          "url": "https://www.jkssb.nic.in/"
         }
       ]
     },
@@ -587,8 +635,8 @@
         },
         {
           "title": "ICAR-ASRB Technical Assistant (T-3) and Senior Technical Assistant (T-4) — 1,393 posts",
-          "meta": "CLOSED 17 Dec 2026, 11:59 PM | Correction 18–20 Dec | Prelims CBT Feb 2027 (date TBA)",
-          "body": "The Agricultural Scientists Recruitment Board (ASRB) is filling 1,393 technical posts of the Indian Council of Agricultural Research (ICAR) through the Centralized Combined Examination 2026 — 1,254 Technical Assistant (T-3) posts in ICAR institutes and 139 Senior Technical Assistant (T-4) posts in Krishi Vigyan Kendras (tentative counts). Notification F. No. 2(2)/2025-Exam dated 11 November 2026; the form opened on 18 November and closes on 17 December 2026 at 11:59 PM, with the fee paid by the same time; a correction window runs 18–20 December. Graduates or diploma holders in agriculture, veterinary science, fisheries, home science, library science, computer applications or engineering, aged 21–30 as on 17 December 2026, can apply. Pay: T-3 Level 5 (₹29,200–92,300), T-4 Level 6 (₹35,400–1,12,400). Selection is a qualifying preliminary CBT followed by a mains CBT — there is no interview.",
+          "meta": "Apply 18 Nov – 31 Dec 2026 (EXTENDED from 17 Dec) | Correction as per extension notice | Prelims CBT Feb 2027 (date TBA) | 1,393 posts",
+          "body": "The Agricultural Scientists Recruitment Board (ASRB) is filling 1,393 technical posts of the Indian Council of Agricultural Research (ICAR) through the Centralized Combined Examination 2026 — 1,254 Technical Assistant (T-3) posts in ICAR institutes and 139 Senior Technical Assistant (T-4) posts in Krishi Vigyan Kendras (tentative counts). Notification F. No. 2(2)/2025-Exam dated 11 November 2026. ASRB notice F. No. 2(2)/2025-Exam (Pt-II) dated 17 December 2026 EXTENDED the online application last date from 17 December to 31 December 2026, 11:59 PM (the form opened on 18 November). Graduates or diploma holders in agriculture, veterinary science, fisheries, home science, library science, computer applications or engineering, aged 21–30 as on the last date, can apply. Pay: T-3 Level 5 (₹29,200–92,300), T-4 Level 6 (₹35,400–1,12,400). Selection is a qualifying preliminary CBT followed by a mains CBT — there is no interview.",
           "url": "https://asrb.org.in/"
         },
         {
@@ -695,8 +743,8 @@
         },
         {
           "title": "BPSC Assistant Education Development Officer (AEDO) 2026 — 935 posts",
-          "meta": "Apply 1–31 Dec 2026 | reported (verify on bpsc.bihar.gov.in)",
-          "body": "Bihar Public Service Commission has cancelled the earlier advertisement and issued a fresh one for 935 AEDO posts, with selection changed from a single exam to prelims plus mains. Graduate, age 21–37. Anyone who applied under the old advertisement has to apply again.",
+          "meta": "CLOSES 31 Dec 2026 | Apply 1–31 Dec 2026 | 935 posts | Graduate | CONFIRMED (BPSC Advertisement 16/2026, 26 Nov 2026)",
+          "body": "Bihar Public Service Commission has cancelled the earlier advertisement and issued a fresh one for 935 AEDO posts, with selection changed from a single exam to prelims plus mains. Graduate, age 21–37. Anyone who applied under the old advertisement has to apply again. The online application last date is 31 December 2026 (fee payment 30 December 2026); the preliminary exam is shown for 28 May 2027.",
           "url": "https://www.bpsc.bihar.gov.in/"
         },
         {
@@ -1042,10 +1090,70 @@
           "url": "https://jeemain.nta.nic.in/"
         },
         {
-          "title": "NEET PG 2026 — final seat resignation till 28 Dec 2026, 5 PM",
-          "meta": "CLOSES 28 Dec 2026 | Resign 24–28 Dec 2026 (extended to 5 PM on 28 Dec) | Security deposit forfeited | Can re-register in Round 3 | CONFIRMED (MCC Notice No. 18, 24 Dec 2026)",
-          "body": "MCC opened a final window to resign a Round 1 or Round 2 seat in NEET PG 2026 counselling (all-India quota), and extended it to 5 PM on 28 December 2026. Candidates who resign lose the security deposit but may re-register for Round 3. Freeze candidates must visit the allotted college; Float candidates resign online. The resignation letter must be generated by the college through the MCC portal.",
+          "title": "NEET PG 2026 — seat resignation CLOSED 31 Dec 2026, 10 AM",
+          "meta": "CLOSED 31 Dec 2026, 10 AM | Resignation 24–31 Dec (extended from 28 Dec) | Security deposit forfeited | Round 3 re-registration | CONFIRMED (MCC Notice 18, 24 Dec 2026; extension 29 Dec 2026)",
+          "body": "The Medical Counselling Committee opened a final window to resign a Round 1 or Round 2 NEET PG 2026 seat (all-India quota) and extended it from 28 December to 10 AM on 31 December 2026. Resigning forfeits the security deposit, but candidates who resign an all-India quota seat can re-register for Round 3. On 31 December 2026 NBEMS lowered the NEET PG 2026 qualifying cut-off by 10 percentile in every category (General/EWS 226, General PwBD 209, SC/ST/OBC 191 out of 720; ranks unchanged). MCC says it is awaiting the revised result from NBEMS for Round 3; the Round 3 result and new dates are not announced yet.",
           "url": "https://mcc.nic.in/"
+        },
+        {
+          "title": "DSSSB Advertisement 07/2026 — 1,994 posts (Delhi)",
+          "meta": "Apply 7 Jan – 5 Feb 2027 (11:59 PM) | 1,994 posts | Nursing Officer 1,355 | Graduate / 12th / 10th post-wise | CONFIRMED (DSSSB Advertisement 07/2026, 30 Dec 2026)",
+          "body": "The Delhi Subordinate Services Selection Board has notified 1,994 posts in Delhi government departments and autonomous bodies under Advertisement 07/2026 dated 30 December 2026. The largest group is Nursing Officer 1,355 posts, then Statistical Assistant 140, Assistant Teacher (Nursery) 93, Librarian 96, Drawing Teacher 63, Music Teacher 23, PGT Computer Science 7, Junior Engineer (Horticulture) 1, Labour Welfare Superintendent 10, Junior Personal Assistant 7 and Sub Station Attendant Gr-II 87. Online applications open on 7 January 2027 at 12 noon and close on 5 February 2027 at 11:59 PM on dsssonline.nic.in. The exam date will be intimated later.",
+          "url": "https://dsssb.delhi.gov.in/"
+        },
+        {
+          "title": "Punjab Master Cadre 2026-27 — 5,051 teacher posts",
+          "meta": "Apply 11 Jan – 10 Feb 2027 | 5,051 posts (4,425 fresh + 626 backlog) | PSTET Paper 2 required | Fee Rs 2,000 (SC/ST Rs 1,000) | CONFIRMED (ERD Punjab detailed advertisement, 31 Dec 2026)",
+          "body": "The Education Recruitment Directorate, Punjab released the detailed advertisement on 31 December 2026 for 5,051 posts — 4,501 Master Cadre teachers across 10 subjects (Social Studies 1,293, Science 783, Mathematics 721, Punjabi 627, English 524, Physical Education 364, Hindi 153, Sanskrit 23, Home Science 10, Music 3) and 550 Special Educator teachers. Apply online 11 January to 10 February 2027 on erd.punjab.gov.in. Eligibility: the prescribed degree, a pass in PSTET Paper 2 and Punjabi up to Matriculation. Age 18–37 as on 1 January 2026, with a one-time 5-year relaxation of the upper limit. Selection: a 150-mark written test and a 50-mark Punjabi qualifying paper in one sitting. Pay Rs 35,400.",
+          "url": "https://erd.punjab.gov.in/"
+        },
+        {
+          "title": "OSSSC Junior Assistant (CRE 2026) — 1,712 posts",
+          "meta": "Apply 18 Jan – 18 Feb 2027 | Registration 18 Jan – 11 Feb | 1,712 posts | Odisha | CONFIRMED (OSSSC advertisement, 30 Dec 2026)",
+          "body": "OSSSC Combined Recruitment Examination 2026 for Junior Assistant (1,409) and Junior Assistant (Welfare) (303) — 1,712 posts in Odisha government departments. Online registration runs 18 January to 11 February 2027 and the online application last date is 18 February 2027. Pay Rs 19,900–63,200.",
+          "url": "https://www.osssc.gov.in/"
+        },
+        {
+          "title": "OSSSC Pharmacy Officer — 1,108 posts",
+          "meta": "Apply 22 Jan – 22 Feb 2027 | Registration 22 Jan – 15 Feb | 1,108 posts | D.Pharm / B.Pharm | CONFIRMED (OSSSC advertisement IIE-98/2026-4041/OSSSC, 30 Dec 2026)",
+          "body": "OSSSC Pharmacy Officer — 1,108 District Cadre Group-C posts in 21 district establishments under the Health and Family Welfare Department, Odisha. Qualification: +2 Science with D.Pharm or B.Pharm and Odisha State Pharmacist Council registration. Online registration 22 January to 15 February 2027; online application last date 22 February 2027. Pay Level 7 (Rs 25,500–81,100).",
+          "url": "https://www.osssc.gov.in/"
+        },
+        {
+          "title": "CG Police 2026-27 (CGSSB) — 5,659 posts",
+          "meta": "Apply 29 Dec 2026 – 18 Jan 2027 (5 PM) | Exam 4 Apr 2027 | 5,659 posts | Class 12 | CONFIRMED (CGSSB advertisement, 29 Dec 2026)",
+          "body": "Chhattisgarh Staff Selection Board notification for 5,659 uniformed posts: Constable GD district police 4,000, Constable GD Chhattisgarh Armed Force 1,417, Excise Constable 100, Jail Warder 100, Constable Band 14, Dog Squad 14, Horse Rider 4 and Sipahi 10. Online applications 29 December 2026 to 18 January 2027 (5 PM); correction window 19–21 January 2027; written exam 4 April 2027 (10 AM–12:15 PM); admit card likely on 23 March 2027.",
+          "url": "https://cgssb.cgstate.gov.in/"
+        },
+        {
+          "title": "KRFB Project Engineer and Site Supervisor — 241 posts (Kerala)",
+          "meta": "Apply 30 Dec 2026 – 15 Jan 2027 (5 PM) | 241 posts | Civil engineering | Contract, 1 year | CONFIRMED (KRFB advertisement CMD/KRFB/002/2026, 30 Dec 2026)",
+          "body": "Kerala Road Fund Board — 241 contract posts: Project Engineer 75 (B.Tech/B.E. Civil, Rs 42,000 a month) and Site Supervisor 166 (Civil diploma or degree, Rs 25,000 a month). Age limit 50 years as on 30 December 2026. Apply online from 30 December 2026 (10 AM) to 15 January 2027 (5 PM) on cmd.kerala.gov.in.",
+          "url": "https://cmd.kerala.gov.in/"
+        },
+        {
+          "title": "JKSSB Advertisement 18/2026 — 132 posts",
+          "meta": "Apply 22 Feb – 23 Mar 2027 | 132 posts | J&K | CONFIRMED (JKSSB Advertisement 18 of 2026, 30 Dec 2026)",
+          "body": "Jammu and Kashmir Services Selection Board Advertisement 18 of 2026 — 132 posts: Panchayat Secretary 51, Driver 55, Welfare Organiser 23 and Junior Assistant 3. Apply online 22 February to 23 March 2027. Pay Rs 19,900–81,100.",
+          "url": "https://www.jkssb.nic.in/"
+        },
+        {
+          "title": "KEA Karnataka PU Lecturer — 814 posts (last date 31 Dec 2026)",
+          "meta": "CLOSES 31 Dec 2026 | Apply 26 Nov – 31 Dec 2026 (extended from 25 Dec) | 814 posts (778 RPC + 36 Kalyana Karnataka) | PG + B.Ed | CONFIRMED (KEA notices, 24 Dec 2026)",
+          "body": "Karnataka Examinations Authority — 814 Pre-University Lecturer (Group B) posts: 778 Residual Parent Cadre and 36 Kalyana Karnataka. The last date to apply and to pay the fee was extended to 31 December 2026 by two KEA notices dated 24 December 2026 (from 25 and 26 December). Qualification: a relevant postgraduate degree with 55% (50% for SC/ST) and B.Ed. Pay Rs 69,250–1,34,200. Written exam planned for February 2027.",
+          "url": "https://cetonline.karnataka.gov.in/kea/"
+        },
+        {
+          "title": "APPSC DIET and SCERT Lecturer — 160 posts (last date 8 Jan 2027)",
+          "meta": "Apply 7 Dec 2026 – 8 Jan 2027 (11:55 PM, extended from 31 Dec) | 160 posts | PG + B.Ed / M.Ed | CONFIRMED (APPSC Notification 30/2026; extension notice 30 Dec 2026)",
+          "body": "Andhra Pradesh Public Service Commission Notification 30/2026 — 160 posts: Senior Lecturer in DIET, Lecturer in SCERT and Lecturer in DIET under the AP School Educational Service. Applications opened on 7 December 2026; the last date was extended from 31 December 2026 to 8 January 2027, 11:55 PM, and APPSC says there will be no further extension. Selection: written exam (computer-based) and a computer proficiency test; exam date not announced.",
+          "url": "https://psc.ap.gov.in/"
+        },
+        {
+          "title": "Bank of Maharashtra Generalist Officer (Scale II) — 500 posts",
+          "meta": "CLOSES 31 Dec 2026 | Apply 16–31 Dec 2026 | 500 posts | Graduate/CA + 3 years experience | CONFIRMED (Bank of Maharashtra notification, 15 Dec 2026)",
+          "body": "Bank of Maharashtra — 500 Generalist Officer (Scale II) posts on a permanent basis. Bachelor's degree or Chartered Accountant qualification with three years of relevant banking experience; age 22–35. Online applications 16 December to 31 December 2026. Selection: online examination, screening and interview. Salary Rs 64,820–93,960.",
+          "url": "https://bankofmaharashtra.bank.in/"
         }
       ]
     },
