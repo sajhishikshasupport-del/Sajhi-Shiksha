@@ -1,7 +1,7 @@
 {
   "title": "Top Colleges & Institutes in India (NIRF 2025)",
-  "intro_short": "India's top-ranked universities, colleges and specialist institutes from the NIRF 2025 rankings — a starting point for shortlisting, not a final answer. NIRF 2026 is still not released (checked 25 Dec 2026), so 2025 stays the latest official list.",
-  "intro_full": "The National Institutional Ranking Framework (NIRF), run by the Ministry of Education, ranks Indian institutions every year across categories: universities, colleges, engineering, medical, law, management, pharmacy and more. This page lists the highest-ranked institutions in each category from the NIRF 2025 rankings, with the entrance route where one applies. Use it to build a shortlist — not to make the final choice. A ranking tells you about an institution's overall standing; it does not tell you whether a particular course, fee level or campus suits your child. Always check the official website for programmes, eligibility, fees and admission dates before applying. NIRF 2026 is still not out, so 2025 remains the latest official list. The Madras High Court dismissed the challenge to NIRF's negative marking on 21 Dec 2026, so the court hold on four categories — Overall, Engineering, Universities and Research Institutions — is over; the Ministry of Education has not announced a release date (checked 25 Dec 2026). Treat any 'NIRF 2026 date' you see online as unconfirmed and check nirfindia.org.",
+  "intro_short": "India's top-ranked universities, colleges and specialist institutes from the NIRF 2025 rankings — a starting point for shortlisting, not a final answer. NIRF 2026 is still not released (checked 1 Jan 2027), so 2025 stays the latest official list.",
+  "intro_full": "The National Institutional Ranking Framework (NIRF), run by the Ministry of Education, ranks Indian institutions every year across categories: universities, colleges, engineering, medical, law, management, pharmacy and more. This page lists the highest-ranked institutions in each category from the NIRF 2025 rankings, with the entrance route where one applies. Use it to build a shortlist — not to make the final choice. A ranking tells you about an institution's overall standing; it does not tell you whether a particular course, fee level or campus suits your child. Always check the official website for programmes, eligibility, fees and admission dates before applying. NIRF 2026 is still not out, so 2025 remains the latest official list. The Madras High Court dismissed the challenge to NIRF's negative marking on 21 Dec 2026, so the court hold on four categories — Overall, Engineering, Universities and Research Institutions — is over; the Ministry of Education has not announced a release date (checked 1 Jan 2027). The National Board of Accreditation told the Madras High Court that institutions with retracted papers will lose marks but will not be barred from NIRF 2026 (reported 31 December 2026). Treat any 'NIRF 2026 date' you see online as unconfirmed and check nirfindia.org.",
   "sections": [
     {
       "heading": "Overall — top 10 (NIRF 2025)",
@@ -89,6 +89,31 @@
           "title": "University of Delhi",
           "body": "NIRF 2025: #5 university. One of India's largest university systems, with its colleges ranked separately; undergraduate admissions through CUET-UG and the DU CSAS portal.",
           "meta": "University #5"
+        },
+        {
+          "title": "Banaras Hindu University, Varanasi",
+          "body": "NIRF 2025: #6 university. A central university in Varanasi with a very wide programme range, including medicine at IMS-BHU; most undergraduate admissions are through CUET-UG.",
+          "meta": "University #6"
+        },
+        {
+          "title": "BITS Pilani",
+          "body": "NIRF 2025: #7 university. A private deemed university known for engineering and integrated first-degree programmes; undergraduate entry is through BITSAT.",
+          "meta": "University #7"
+        },
+        {
+          "title": "Amrita Vishwa Vidyapeetham, Coimbatore",
+          "body": "NIRF 2025: #8 university. A private deemed university; engineering admission through AEEE or JEE Main, and health-science courses through NEET.",
+          "meta": "University #8"
+        },
+        {
+          "title": "Jadavpur University, Kolkata",
+          "body": "NIRF 2025: #9 university. A state university in Kolkata; B.Tech admission through WBJEE, and arts and science seats by merit with departmental tests for some courses.",
+          "meta": "University #9"
+        },
+        {
+          "title": "Aligarh Muslim University",
+          "body": "NIRF 2025: #10 university. A central university; some undergraduate programmes admit through CUET-UG and others through the university's own departmental tests.",
+          "meta": "University #10"
         }
       ]
     },
@@ -121,6 +146,31 @@
           "title": "St. Stephen's College, Delhi",
           "body": "NIRF 2025: #5 college. A University of Delhi college with its own interview process for shortlisted CUET candidates.",
           "meta": "College #5"
+        },
+        {
+          "title": "Ramakrishna Mission Vivekananda Centenary College, Rahara, Kolkata",
+          "body": "NIRF 2025: #6 college. An autonomous boys' college at Rahara near Kolkata, mainly science programmes; admission through its own test and merit.",
+          "meta": "College #6"
+        },
+        {
+          "title": "Atma Ram Sanatan Dharma College (ARSD), Delhi",
+          "body": "NIRF 2025: #7 college. A University of Delhi college; undergraduate admissions through CUET-UG and DU CSAS.",
+          "meta": "College #7"
+        },
+        {
+          "title": "St. Xavier's College, Kolkata",
+          "body": "NIRF 2025: #8 college. An autonomous Kolkata college that admits on its own merit index and tests — not through CUET.",
+          "meta": "College #8"
+        },
+        {
+          "title": "PSGR Krishnammal College for Women, Coimbatore",
+          "body": "NIRF 2025: #9 college. An autonomous women's college in Coimbatore; admission on the merit of the qualifying exam.",
+          "meta": "College #9"
+        },
+        {
+          "title": "PSG College of Arts and Science, Coimbatore",
+          "body": "NIRF 2025: #10 college. An autonomous arts and science college in Coimbatore; admission on the merit of the qualifying exam.",
+          "meta": "College #10"
         }
       ]
     },
@@ -355,8 +405,8 @@
       "items": [
         {
           "title": "Are the NIRF 2026 rankings out?",
-          "body": "No. As of 25 December 2026 the 2026 rankings are not published; 2025 is the latest edition. The Madras High Court dismissed the challenge to the negative marking on 21 December 2026, so the court hold on four categories — Overall, Engineering, Universities and Research Institutions — is over. The Ministry of Education has not announced a release date, so check nirfindia.org before trusting any date you see elsewhere.",
-          "meta": "Not released | checked 25 Dec 2026"
+          "body": "No. As of 1 January 2027 the 2026 rankings are not published; 2025 is the latest edition. The Madras High Court dismissed the challenge to the negative marking on 21 December 2026, so the court hold on four categories — Overall, Engineering, Universities and Research Institutions — is over. The Ministry of Education has not announced a release date, so check nirfindia.org before trusting any date you see elsewhere.",
+          "meta": "Not released | checked 1 Jan 2027"
         },
         {
           "title": "Which are the top universities in India?",
