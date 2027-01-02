@@ -5,7 +5,7 @@
   "sections": [
     {
       "heading": "Which exam is on which date (Oct 2026 – Apr 2027)",
-      "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 1 Jan 2027.",
+      "body": "Looking for a specific date? Here is every key date in this calendar, in order. Tap an exam to open its official website. Last refreshed 2 Jan 2027.",
       "icon": "calendar",
       "items": [
         {
@@ -619,6 +619,36 @@
           "meta": "CONFIRMED (JKSSB Advertisement 18 of 2026, 30 Dec 2026)",
           "body": "JKSSB — 132 posts in Jammu and Kashmir: Panchayat Secretary 51, Driver 55, Welfare Organiser 23, Junior Assistant 3. Apply online 22 February to 23 March 2027. Pay Rs 19,900–81,100.",
           "url": "https://www.jkssb.nic.in/"
+        },
+        {
+          "title": "4 Jan 2027",
+          "meta": "CONFIRMED (IIT Madras GATE 2027 schedule; NTA notice, 2 Jan 2027)",
+          "body": "Two deadlines on this date. (1) GATE 2027 exam-city intimation slip — IIT Madras releases the allotted exam city for all papers; the admit card date is still TBA (January 2027). GATE 2027 is on 6, 7, 13, 14, 20 and 21 February 2027. (2) JEE Main 2027 Session 1 — exam-city change facility for 43,187 candidates who were allotted their third or fourth preference (or a city outside their four choices): a revised city choice can be submitted up to 11:50 PM on 4 January, on availability and first-come-first-served, and the change is final. The Session 1 admit card is due on 13 January; exam 20–24 and 28 January 2027.",
+          "url": "https://gate2027.iitm.ac.in/"
+        },
+        {
+          "title": "11–23 Jan 2027",
+          "meta": "CONFIRMED (HSSC advertisements 01/2027 to 09/2027, 1 Jan 2027)",
+          "body": "HSSC (Haryana) recruitment 2027 — 11,357 posts in 9 advertisements: CET Phase II Group C (2,331 posts in Advt 01/2027), Trained Graduate Teachers (TGT) and Haryana Police Sub-Inspector. Apply online 11–23 January 2027; Police SI closes 25 January 2027. Age 18–42 for Group C/TGT (21–27 for Police SI). No application fee for Group C posts. Correction window 24–26 January (26–28 January for TGT and SI). Exam dates to be announced.",
+          "url": "https://hssc.gov.in/"
+        },
+        {
+          "title": "1–30 Jan 2027",
+          "meta": "CONFIRMED (CRPF advertisement dated 17 Dec 2026)",
+          "body": "CRPF Paramedical Staff 2027 — 502 Group B and Group C posts: Inspector (Dietician), Sub-Inspector (Staff Nurse, Radiographer), Assistant Sub-Inspector, Head Constable and Constable (Paramedical). Online application 1–30 January 2027 on rect.crpf.gov.in. Selection: PET/PST, computer-based test, trade test, document verification and medical examination.",
+          "url": "https://rect.crpf.gov.in/"
+        },
+        {
+          "title": "13 Jan 2027",
+          "meta": "CONFIRMED (UPSC Annual Calendar 2027, 20 May 2026)",
+          "body": "UPSC Civil Services (Preliminary) Examination 2027 and Indian Forest Service (Preliminary) 2027 — notification on 13 January 2027. Apply online till 2 February 2027; the Prelims exam is on 23 May 2027 (Sunday). Same date: JEE Main 2027 Session 1 admit card (NTA).",
+          "url": "https://upsc.gov.in/"
+        },
+        {
+          "title": "15 Jan 2027",
+          "meta": "CONFIRMED (scholarships.gov.in, checked 1 Jan 2027)",
+          "body": "NSP (National Scholarship Portal) — institute verification deadline for the central schemes whose student application window closed on 31 December 2026 (PM-USP CSSS, AICTE Pragati/Saksham/Swanath, PG scholarship, Ishan Uday and others). Defective applications can also be verified till 15 January 2027. Exception: NMMSS institute verification closed on 30 November 2026. Nodal-officer (L2) verification runs till 31 January 2027.",
+          "url": "https://scholarships.gov.in/"
         }
       ]
     },
@@ -1351,7 +1381,7 @@
         {
           "title": "Refreshed twice a week",
           "body": "This calendar is updated every Monday and Thursday, and whenever a new notification is issued. If you are reading it on a later date, verify the current position on the official website before applying.",
-          "meta": "Last refreshed 1 Jan 2027"
+          "meta": "Last refreshed 2 Jan 2027"
         }
       ]
     },
